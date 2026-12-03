@@ -3,40 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AURIMAC™ | Industrial Mining Intelligence & Optimization Systems</title>
-  
+  <title>AURIMAC™ | Hybrid Cloud-Edge Mining Intelligence &amp; Fiduciary AI Platform</title>
+  <meta name="description" content="Scalable B2B SaaS and AI intelligence platform for mining compliance, automated geochemical assurance, 3D volumetric reconciliation, risk-adjusted capital valuation, and telemetry-driven fleet optimization.">
+  <meta property="og:title" content="AURIMAC™ | Mining Intelligence &amp; Fiduciary AI Platform">
+  <meta property="og:description" content="Hybrid Edge-to-Cloud B2B SaaS platform uniting automated geochemical assurance, 3D spatial reconciliation, risk-adjusted valuation, and operational fleet telemetry.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aurimac.com">
+
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="Auri_blue_gold.png">
-  
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  
+
   <style>
-    body { 
-      font-family: 'Inter', sans-serif; 
-      background-color: #07090E; 
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #07090E;
       background-image: radial-gradient(circle at 20% 15%, rgba(37, 99, 235, 0.08) 0%, rgba(7, 9, 14, 1) 60%),
                         radial-gradient(circle at 80% 80%, rgba(245, 158, 11, 0.04) 0%, rgba(7, 9, 14, 1) 50%);
     }
     h1, h2, h3, .font-heading { font-family: 'Space Grotesk', sans-serif; }
-    .gold-gradient { 
-      background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%); 
-      -webkit-background-clip: text; 
-      -webkit-text-fill-color: transparent; 
+    .gold-gradient {
+      background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
     .blue-gradient {
       background: linear-gradient(135deg, #60A5FA 0%, #2563EB 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .card-bg { 
-      background-color: rgba(17, 24, 39, 0.65); 
-      backdrop-filter: blur(12px); 
+    .card-bg {
+      background-color: rgba(17, 24, 39, 0.65);
+      backdrop-filter: blur(12px);
     }
   </style>
 </head>
@@ -44,31 +49,36 @@
 
   <!-- Header / Navigation -->
   <header class="border-b border-gray-800/80 bg-[#07090E]/90 sticky top-0 z-50 backdrop-blur-md">
-    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
-      
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2">
+
       <!-- Brand & Emblem -->
-      <div class="flex items-center space-x-2 sm:space-x-3 min-w-0">
+      <a href="https://aurimac.com" class="flex items-center space-x-2 sm:space-x-3 min-w-0">
         <img src="Auri_blue_gold.png" alt="AURIMAC Emblem" class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg border border-blue-500/30 shadow-md shadow-blue-500/10 object-contain bg-black/40 p-0.5 flex-shrink-0">
         <div class="flex items-center space-x-2 truncate">
           <span class="text-lg sm:text-2xl font-bold tracking-wide sm:tracking-wider font-heading text-white whitespace-nowrap">AURIMAC<span class="text-amber-500">™</span></span>
-          <span id="brand-sub" class="hidden md:inline-block text-[11px] uppercase tracking-widest px-2.5 py-0.5 rounded bg-blue-500/10 text-blue-400 font-semibold border border-blue-500/20">
-            Expert Systems
+          <span id="brand-sub" class="hidden lg:inline-block text-[11px] uppercase tracking-widest px-2.5 py-0.5 rounded bg-blue-500/10 text-blue-400 font-semibold border border-blue-500/20">
+            Mining AI Platform
           </span>
         </div>
-      </div>
+      </a>
 
-      <!-- Controls: Trilingual Switcher + Contact -->
-      <div class="flex items-center space-x-1.5 sm:space-x-4 flex-shrink-0">
-        
+      <!-- Controls: Trilingual Switcher + Client Portal + Contact -->
+      <div class="flex items-center space-x-1.5 sm:space-x-3 flex-shrink-0">
+
         <!-- Language Switcher Pill -->
         <div class="flex items-center bg-gray-900/90 border border-gray-800 p-0.5 sm:p-1 rounded-lg text-[11px] sm:text-xs font-mono">
-          <button onclick="setLanguage('en')" id="lang-btn-en" class="px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded transition-all font-semibold">EN</button>
-          <button onclick="setLanguage('es')" id="lang-btn-es" class="px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded transition-all font-semibold">ES</button>
-          <button onclick="setLanguage('zh')" id="lang-btn-zh" class="px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded transition-all font-semibold">中文</button>
+          <button type="button" onclick="setLanguage('en')" id="lang-btn-en" class="px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded transition-all font-semibold">EN</button>
+          <button type="button" onclick="setLanguage('es')" id="lang-btn-es" class="px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded transition-all font-semibold">ES</button>
+          <button type="button" onclick="setLanguage('zh')" id="lang-btn-zh" class="px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded transition-all font-semibold">中文</button>
         </div>
 
+        <!-- Client Portal / Live SaaS App CTA -->
+        <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="nav-app-btn" class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider px-2.5 sm:px-4 py-1.5 sm:py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition-all shadow-lg shadow-blue-600/20 whitespace-nowrap">
+          Client Portal
+        </a>
+
         <!-- Contact CTA -->
-        <a href="mailto:info@aurimac.com" id="nav-contact-btn" class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider px-2.5 sm:px-4 py-1.5 sm:py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-black transition-all shadow-lg shadow-amber-500/10 whitespace-nowrap">
+        <a href="mailto:info@aurimac.com?subject=AURIMAC%20Platform%20Inquiry" id="nav-contact-btn" class="hidden sm:inline-flex text-[11px] sm:text-xs font-semibold uppercase tracking-wider px-3 sm:px-4 py-1.5 sm:py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-black transition-all shadow-lg shadow-amber-500/10 whitespace-nowrap">
           Contact
         </a>
       </div>
@@ -76,37 +86,48 @@
     </div>
   </header>
 
-  <!-- Hero Section (2-Column Desktop Split) -->
+  <!-- Main Content -->
   <main class="max-w-7xl mx-auto px-6 py-12 lg:py-20 flex-grow flex flex-col justify-center">
-    
+
+    <!-- Hero Section (2-Column Desktop Split) -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      
+
       <!-- Left Column: Value Proposition -->
       <div class="lg:col-span-7 space-y-6">
-        
+
         <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-gray-900 border border-gray-800 text-xs text-gray-300">
           <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
-          <span id="hero-badge">Offline-First Industrial Optimization Engine</span>
+          <span id="hero-badge">Hybrid Edge-to-Cloud Mining Intelligence SaaS</span>
         </div>
-        
+
         <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15]">
-          <span id="hero-h1-pre">Adaptive Fuel & Gold Yield</span> <span id="hero-h1-span" class="gold-gradient">Optimization.</span>
+          <span id="hero-h1-pre">Fiduciary Mining AI &amp; Operational</span> <span id="hero-h1-span" class="gold-gradient">Optimization.</span>
         </h1>
-        
+
         <p id="hero-p" class="text-base sm:text-lg text-gray-300 font-light leading-relaxed max-w-2xl">
-          High-performance industrial expert system combining deterministic physical mass-balance models with machine-learning telemetry for alluvial and open-pit mining operations.
+          Scalable B2B SaaS platform uniting automated geochemical compliance, 3D spatial reconciliation, risk-adjusted capital modeling, and telemetry-driven fleet optimization across alluvial and open-pit mining operations.
         </p>
+
+        <!-- Primary Action Buttons -->
+        <div class="pt-1 flex flex-wrap items-center gap-3">
+          <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="hero-cta-app" class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-black text-xs sm:text-sm font-semibold uppercase tracking-wider transition-all shadow-lg shadow-amber-500/15">
+            Launch Platform &rarr;
+          </a>
+          <a href="mailto:info@aurimac.com?subject=AURIMAC%20Institutional%20Access%20Request" id="hero-cta-demo" class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-gray-900/90 hover:bg-gray-800 text-gray-200 border border-gray-700 hover:border-blue-500/50 text-xs sm:text-sm font-semibold uppercase tracking-wider transition-all">
+            Request Access
+          </a>
+        </div>
 
         <!-- Technical Checkmarks -->
         <div class="pt-2 flex flex-wrap gap-3 text-xs text-gray-400 font-mono">
           <div class="flex items-center space-x-2 bg-gray-900/80 px-3 py-1.5 rounded-md border border-gray-800">
-            <span class="text-blue-400 font-bold">✓</span> <span id="check-1">Zero-Cloud Dependency</span>
+            <span class="text-blue-400 font-bold">✓</span> <span id="check-1">Hybrid Edge-to-Cloud Sync</span>
           </div>
           <div class="flex items-center space-x-2 bg-gray-900/80 px-3 py-1.5 rounded-md border border-gray-800">
-            <span class="text-blue-400 font-bold">✓</span> <span id="check-2">100% Air-Gapped Edge Nodes</span>
+            <span class="text-blue-400 font-bold">✓</span> <span id="check-2">JORC / NI 43-101 / VALMIN Ready</span>
           </div>
           <div class="flex items-center space-x-2 bg-gray-900/80 px-3 py-1.5 rounded-md border border-gray-800">
-            <span class="text-amber-500 font-bold">✓</span> <span id="check-3">Deterministic Math Engine</span>
+            <span class="text-amber-500 font-bold">✓</span> <span id="check-3">AI &amp; Physics-Informed Engine</span>
           </div>
         </div>
 
@@ -116,9 +137,9 @@
       <div class="lg:col-span-5 flex justify-center">
         <div class="relative group w-full max-w-lg lg:max-w-none">
           <div class="absolute -inset-1 bg-gradient-to-r from-blue-600/20 to-amber-500/20 rounded-2xl blur-lg opacity-75 group-hover:opacity-100 transition duration-500"></div>
-          <img 
-            src="Aurimac_machinery.png" 
-            alt="AURIMAC Heavy Alluvial Mining Operations" 
+          <img
+            src="Aurimac_machinery.png"
+            alt="AURIMAC Heavy Mining Operations Intelligence"
             class="relative w-full aspect-[4/3] object-cover rounded-2xl border border-gray-800/80 shadow-2xl ring-1 ring-white/10"
           >
         </div>
@@ -126,121 +147,134 @@
 
     </div>
 
+    <!-- Platform Modules Header -->
+    <div class="mt-16 lg:mt-24 max-w-3xl space-y-2.5">
+      <div id="suite-eyebrow" class="text-xs font-mono uppercase tracking-widest text-blue-400 font-semibold">
+        Integrated Platform Modules
+      </div>
+      <h2 id="suite-heading" class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+        End-to-End Quantitative Assurance from Assay to Shift Execution
+      </h2>
+      <p id="suite-sub" class="text-sm sm:text-base text-gray-400 font-light leading-relaxed">
+        AURIMAC™ connects geochemical governance, 3D spatial valuation, and live operational control inside a unified cloud-synchronized workspace.
+      </p>
+    </div>
+
     <!-- 6-Card Enterprise Capabilities Matrix (2 Rows of 3 Cards) -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-16 lg:mt-24">
-      
-      <!-- Card 01: Fleet & Fuel Optimization -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+
+      <!-- Card 01: Automated Geochemical Assurance -->
       <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 transition-all flex flex-col justify-between">
         <div class="space-y-3">
           <div class="w-9 h-9 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs font-mono">
             01
           </div>
-          <h3 id="card1-title" class="text-base font-bold text-white tracking-wide">Fleet & Fuel Optimization</h3>
-        <p id="card1-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Kinematic dispatch algorithms utilizing thermodynamic load curves to minimize specific fuel consumption (L/m³) under daily shift rationing, eliminating shovel queueing.
+          <h3 id="card1-title" class="text-base font-bold text-white tracking-wide">Automated Geochemical Assurance</h3>
+          <p id="card1-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
+            Cloud AI document extraction and automated QA/QC verification for laboratory assay certificates, flagging accreditation gaps, instrumental anomalies, and compliance deviations under ISO/IEC 17025, JORC, and NI 43-101 frameworks.
           </p>
         </div>
-        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between">
-          <span>Kinematic Fleet Dispatch</span>
-          <span>Cycle Optimization</span>
+        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
+          <span id="card1-tag-a">LIMS &amp; Assay AI</span>
+          <span id="card1-tag-b">ISO 17025 / JORC</span>
         </div>
       </div>
 
-      <!-- Card 02: Hydrodynamic Tailings Shield -->
+      <!-- Card 02: 3D Geodesic Digital Twin -->
       <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-amber-500/40 hover:shadow-xl hover:shadow-amber-500/5 transition-all flex flex-col justify-between">
         <div class="space-y-3">
           <div class="w-9 h-9 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 font-bold text-xs font-mono">
             02
           </div>
-          <h3 id="card2-title" class="text-base font-bold text-white tracking-wide">Hydrodynamic Tailings Shield</h3>
+          <h3 id="card2-title" class="text-base font-bold text-white tracking-wide">3D Geodesic Digital Twin</h3>
           <p id="card2-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Gravimetric recovery modeling based on advanced fluid mechanics to dynamically balance wash-plant pulp density, preventing fine gold losses in sluice tailings.
+            Interactive spatial verification of concession boundaries, excavation geometries, and georeferenced sampling networks in true metric coordinates to establish auditable subsurface volume baselines.
           </p>
         </div>
-        <div class="pt-2 text-[11px] font-mono text-amber-400/80 border-t border-gray-800/60 flex items-center justify-between">
-          <span>Fluid Dynamics</span>
-          <span>Sedimentation Equilibrium</span>
+        <div class="pt-2 text-[11px] font-mono text-amber-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
+          <span id="card2-tag-a">Spatial Volumetrics</span>
+          <span id="card2-tag-b">3D Reconciliation</span>
         </div>
       </div>
 
-      <!-- Card 03: Fuel Audit & Discrepancy Detection -->
+      <!-- Card 03: Risk-Adjusted Valuation & Due Diligence -->
       <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 transition-all flex flex-col justify-between">
         <div class="space-y-3">
           <div class="w-9 h-9 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs font-mono">
             03
           </div>
-          <h3 id="card3-title" class="text-base font-bold text-white tracking-wide">Fuel Audit & Discrepancy Detection</h3>
+          <h3 id="card3-title" class="text-base font-bold text-white tracking-wide">Risk-Adjusted Valuation &amp; Due Diligence</h3>
           <p id="card3-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Cross-reconciliation between thermodynamic kinematic consumption and fuel pump logs to instantly isolate operational deviations, line leaks, and unaccounted fuel loss.
+            Quantitative reconciliation engine benchmarking external resource and financial projections against verified physical reality, fleet capital requirements, and international VALMIN and CIMVAL valuation governance.
           </p>
         </div>
-        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between">
-          <span>Audit Ledger</span>
-          <span>Δ Theoretical vs Real</span>
+        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
+          <span id="card3-tag-a">Capital Governance</span>
+          <span id="card3-tag-b">VALMIN / CIMVAL</span>
         </div>
       </div>
 
-      <!-- Card 04: Air-Gapped Industrial Nodes -->
+      <!-- Card 04: Tactical Fleet & Fuel Optimization -->
       <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 transition-all flex flex-col justify-between">
         <div class="space-y-3">
           <div class="w-9 h-9 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs font-mono">
             04
           </div>
-          <h3 id="card4-title" class="text-base font-bold text-white tracking-wide">Air-Gapped Industrial Nodes</h3>
+          <h3 id="card4-title" class="text-base font-bold text-white tracking-wide">Tactical Fleet &amp; Fuel Optimization</h3>
           <p id="card4-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Self-contained on-premises edge computing architecture running in hardened containers, engineered for isolated mining camps operating without satellite or cellular internet.
+            Physics-informed shift dispatch and haulage routing algorithms designed to minimize specific fuel consumption (L/m³) across variable terrain, haul gradients, and daily equipment availability constraints.
           </p>
         </div>
-        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between">
-          <span>Docker Edge Node</span>
-          <span>100% Offline Ready</span>
+        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
+          <span id="card4-tag-a">Kinematic Dispatch</span>
+          <span id="card4-tag-b">Shift Efficiency</span>
         </div>
       </div>
 
-      <!-- Card 05: Expert Systems for Alluvial Mining -->
+      <!-- Card 05: Yield Shield & Fuel Reconciliation -->
       <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-amber-500/40 hover:shadow-xl hover:shadow-amber-500/5 transition-all flex flex-col justify-between">
         <div class="space-y-3">
           <div class="w-9 h-9 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 font-bold text-xs font-mono">
             05
           </div>
-          <h3 id="card5-title" class="text-base font-bold text-white tracking-wide">Expert Systems for Alluvial Mining</h3>
+          <h3 id="card5-title" class="text-base font-bold text-white tracking-wide">Yield Shield &amp; Fuel Reconciliation</h3>
           <p id="card5-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Deterministic physical decision logic incorporating alluvial swell factors, rolling resistance in muddy haul roads, and equipment mechanical availability bounds.
+            Hydrodynamic feed-rate governance to protect fine-mineral recovery in washing circuits, paired with automated fuel ledger reconciliation to isolate operational variances and unaccounted losses in real time.
           </p>
         </div>
-        <div class="pt-2 text-[11px] font-mono text-amber-400/80 border-t border-gray-800/60 flex items-center justify-between">
-          <span>Domain Heuristics</span>
-          <span>Physics-Based Rules</span>
+        <div class="pt-2 text-[11px] font-mono text-amber-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
+          <span id="card5-tag-a">Recovery Control</span>
+          <span id="card5-tag-b">Variance Detection</span>
         </div>
       </div>
 
-      <!-- Card 06: Telemetry & Machine Learning Ready -->
+      <!-- Card 06: Hybrid Edge-to-Cloud AI Architecture -->
       <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 transition-all flex flex-col justify-between">
         <div class="space-y-3">
           <div class="w-9 h-9 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs font-mono">
             06
           </div>
-          <h3 id="card6-title" class="text-base font-bold text-white tracking-wide">Telemetry & Machine Learning Ready</h3>
+          <h3 id="card6-title" class="text-base font-bold text-white tracking-wide">Hybrid Edge-to-Cloud AI Architecture</h3>
           <p id="card6-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Industrial time-series spatial infrastructure architected to ingest high-frequency GPS telemetry and train localized Machine Learning models for behavioral anomaly detection.
+            Field nodes operate seamlessly during intermittent mine-site connectivity, synchronizing telemetry, spatial logs, and assay documents to scalable cloud infrastructure for multimodal AI extraction and continuous ML model training.
           </p>
         </div>
-        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between">
-          <span>High-Frequency Telemetry</span>
-          <span>Predictive Spatial AI</span>
+        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
+          <span id="card6-tag-a">Cloud AI &amp; Telemetry</span>
+          <span id="card6-tag-b">Offline-Resilient Edge</span>
         </div>
       </div>
 
     </div>
 
-    <!-- Institutional Deployment Notice -->
+    <!-- Cloud & Edge SaaS Deployment Notice -->
     <div class="mt-12 p-6 rounded-xl bg-gray-900/60 border border-gray-800 text-xs sm:text-sm text-gray-400 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
       <div>
-        <span id="notice-title" class="font-semibold text-white uppercase tracking-wider block sm:inline">Deployment Notice: </span>
-        <span id="notice-desc">AURIMAC™ is deployed exclusively via on-premises edge appliances and specialized industrial engineering audits.</span>
+        <span id="notice-title" class="font-semibold text-white uppercase tracking-wider block sm:inline">Platform Architecture: </span>
+        <span id="notice-desc">AURIMAC™ is delivered as a multi-tenant B2B cloud SaaS platform with optional offline-resilient edge synchronization for remote mining operations.</span>
       </div>
-      <a href="mailto:info@aurimac.com" id="notice-cta" class="text-amber-400 hover:text-amber-300 font-semibold whitespace-nowrap">
-        Request Technical Audit &rarr;
+      <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="notice-cta" class="text-amber-400 hover:text-amber-300 font-semibold whitespace-nowrap">
+        Open Client Portal &rarr;
       </a>
     </div>
 
@@ -248,135 +282,272 @@
 
   <!-- Footer -->
   <footer class="border-t border-gray-900 bg-[#04060A] py-8">
-    <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500 gap-4">
-      <div>
-        © 2026 AURIMAC™ Engine. All rights reserved. Santa Cruz de la Sierra — La Paz, Bolivia.
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 gap-4">
+      <div id="footer-copy">
+        © 2026 AURIMAC™. All rights reserved. Santa Cruz de la Sierra — La Paz, Bolivia.
       </div>
-      <div class="flex space-x-6 font-mono">
-        <span>info@aurimac.com</span>
+      <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono">
+        <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="footer-portal" class="hover:text-gray-300 transition-colors">Client Portal</a>
+        <a href="#privacy" onclick="openLegalModal('privacy'); return false;" id="footer-privacy" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
+        <a href="#terms" onclick="openLegalModal('terms'); return false;" id="footer-terms" class="hover:text-gray-300 transition-colors">Terms of Service</a>
+        <!-- UPDATE HREF ONCE OFFICIAL LINKEDIN COMPANY PAGE SLUG IS CONFIRMED -->
+        <a href="https://www.linkedin.com/company/aurimac/" target="_blank" rel="noopener noreferrer" class="hover:text-gray-300 transition-colors">LinkedIn</a>
+        <a href="mailto:info@aurimac.com" class="hover:text-gray-300 transition-colors">info@aurimac.com</a>
       </div>
     </div>
   </footer>
 
-  <!-- Zero-Latency Client-Side Trilingual Engine -->
+  <!-- Legal Modal: Privacy Policy (Zero-404, Crawl-Accessible DOM Content) -->
+  <div id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" class="hidden fixed inset-0 z-[100] items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="if(event.target === this) closeLegalModal()">
+    <div class="bg-[#0B0F19] border border-gray-800 rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-gray-800">
+        <h2 id="privacy-modal-title" class="text-base sm:text-lg font-bold text-white font-heading">AURIMAC™ Privacy Policy</h2>
+        <button type="button" onclick="closeLegalModal()" aria-label="Close" class="text-gray-400 hover:text-white text-xl leading-none px-2">&times;</button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-gray-300 leading-relaxed font-light">
+        <p class="text-gray-400 font-mono text-[11px]">Effective Date: January 1, 2026 | Contact: info@aurimac.com</p>
+        <p><strong class="text-white font-semibold">1. Scope.</strong> This Privacy Policy governs information collected through <span class="font-mono text-gray-200">aurimac.com</span> and the authenticated B2B SaaS platform at <span class="font-mono text-gray-200">app.aurimac.com</span> operated by AURIMAC™.</p>
+        <p><strong class="text-white font-semibold">2. Data Collected.</strong> We process only business contact details submitted voluntarily via email, institutional authentication credentials, security access logs, and customer-authorized operational, spatial, or assay datasets uploaded within tenant workspaces.</p>
+        <p><strong class="text-white font-semibold">3. Purpose &amp; Cloud Processing.</strong> Data is processed strictly to provide, secure, and synchronize B2B software functionality, automated document intelligence, and telemetry analytics across our Hybrid Edge-to-Cloud infrastructure. AURIMAC™ does not sell customer data or share confidential mining datasets with third parties.</p>
+        <p><strong class="text-white font-semibold">4. Security &amp; Retention.</strong> Tenant environments use encrypted transport (TLS), role-based access control, and logical isolation. Customer datasets are retained only for the duration of an active commercial agreement or as required by applicable law, and deleted upon verified tenant request.</p>
+        <p><strong class="text-white font-semibold">5. Rights &amp; Inquiries.</strong> Authorized users may request access, correction, or deletion of personal contact data by emailing <a href="mailto:info@aurimac.com" class="text-blue-400 hover:underline">info@aurimac.com</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal Modal: Terms of Service (Zero-404, Crawl-Accessible DOM Content) -->
+  <div id="modal-terms" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title" class="hidden fixed inset-0 z-[100] items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="if(event.target === this) closeLegalModal()">
+    <div class="bg-[#0B0F19] border border-gray-800 rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-gray-800">
+        <h2 id="terms-modal-title" class="text-base sm:text-lg font-bold text-white font-heading">AURIMAC™ Terms of Service</h2>
+        <button type="button" onclick="closeLegalModal()" aria-label="Close" class="text-gray-400 hover:text-white text-xl leading-none px-2">&times;</button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-gray-300 leading-relaxed font-light">
+        <p class="text-gray-400 font-mono text-[11px]">Effective Date: January 1, 2026 | Jurisdiction: Bolivia</p>
+        <p><strong class="text-white font-semibold">1. Authorized B2B Use.</strong> Access to <span class="font-mono text-gray-200">app.aurimac.com</span> is restricted to authorized commercial organizations and designated users. Unauthorized access attempts, automated scraping, reverse engineering, or credential sharing are strictly prohibited.</p>
+        <p><strong class="text-white font-semibold">2. Intellectual Property.</strong> All software architecture, user interfaces, algorithms, models, documentation, and trademarks associated with AURIMAC™ remain the exclusive intellectual property of AURIMAC™. Customers retain full ownership of all raw operational, geological, and laboratory data uploaded to their workspace.</p>
+        <p><strong class="text-white font-semibold">3. Decision-Support Software.</strong> AURIMAC™ provides analytical and compliance decision-support software. Final investment, engineering, and statutory mineral reporting sign-off (including JORC, NI 43-101, VALMIN, and CIMVAL filings) remains the sole responsibility of the customer and its accredited Competent / Qualified Persons.</p>
+        <p><strong class="text-white font-semibold">4. Availability &amp; Liability.</strong> Platform services are governed by the applicable enterprise subscription agreement. Except as expressly stated in writing, the website and software are provided on an "as-is" commercial basis without implied warranties.</p>
+        <p><strong class="text-white font-semibold">5. Contact.</strong> Legal and licensing inquiries may be directed to <a href="mailto:info@aurimac.com" class="text-blue-400 hover:underline">info@aurimac.com</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Zero-Latency Client-Side Trilingual Engine + Modal Controller -->
   <script>
     const translations = {
       en: {
-        brand_sub: "Expert Systems",
+        page_title: "AURIMAC™ | Hybrid Cloud-Edge Mining Intelligence & Fiduciary AI Platform",
+        brand_sub: "Mining AI Platform",
+        nav_app_btn: "Client Portal",
         nav_contact_btn: "Contact",
-        hero_badge: "Offline-First Industrial Optimization Engine",
-        hero_h1_pre: "Adaptive Fuel & Gold Yield",
+        hero_badge: "Hybrid Edge-to-Cloud Mining Intelligence SaaS",
+        hero_h1_pre: "Fiduciary Mining AI & Operational",
         hero_h1_span: "Optimization.",
-        hero_p: "High-performance industrial expert system combining deterministic physical mass-balance models with machine-learning telemetry for alluvial and open-pit mining operations.",
-        check_1: "Zero-Cloud Dependency",
-        check_2: "100% Air-Gapped Edge Nodes",
-        check_3: "Deterministic Math Engine",
-        card1_title: "Fleet & Fuel Optimization",
-        card1_desc: "Kinematic dispatch algorithms utilizing thermodynamic load curves to minimize specific fuel consumption (L/m³) under daily shift rationing, eliminating shovel queueing.",
-        card2_title: "Hydrodynamic Tailings Shield",
-        card2_desc: "Gravimetric recovery modeling based on advanced fluid mechanics to dynamically balance wash-plant pulp density, preventing fine gold losses in sluice tailings.",
-        card3_title: "Fuel Audit & Discrepancy Detection",
-        card3_desc: "Cross-reconciliation between thermodynamic kinematic consumption and fuel pump logs to instantly isolate operational deviations, line leaks, and unaccounted fuel loss.",
-        card4_title: "Air-Gapped Industrial Nodes",
-        card4_desc: "Self-contained on-premises edge computing architecture running in hardened containers, engineered for isolated mining camps operating without satellite or cellular internet.",
-        card5_title: "Expert Systems for Alluvial Mining",
-        card5_desc: "Deterministic physical decision logic incorporating alluvial swell factors, rolling resistance in muddy haul roads, and equipment mechanical availability bounds.",
-        card6_title: "Telemetry & Predictive AI Ready",
-        card6_desc: "Industrial time-series spatial infrastructure architected to ingest high-frequency GPS telemetry and train localized Machine Learning and heuristic models for adaptive anomaly detection.",
-        preview_title: "Tactical Command & Reconciliation Dashboard",
-        preview_desc: "Transform raw kinematic data into executive financial clarity. The offline edge interface provides real-time Gross-to-Net cash bridges, deterministic fuel audits, and dynamic fleet allocation without requiring cloud connectivity.",
-        notice_title: "Deployment Notice: ",
-        notice_desc: "AURIMAC™ is deployed exclusively via on-premises edge appliances and specialized industrial engineering audits.",
-        notice_cta: "Request Technical Audit →"
+        hero_p: "Scalable B2B SaaS platform uniting automated geochemical compliance, 3D spatial reconciliation, risk-adjusted capital modeling, and telemetry-driven fleet optimization across alluvial and open-pit mining operations.",
+        hero_cta_app: "Launch Platform →",
+        hero_cta_demo: "Request Access",
+        check_1: "Hybrid Edge-to-Cloud Sync",
+        check_2: "JORC / NI 43-101 / VALMIN Ready",
+        check_3: "AI & Physics-Informed Engine",
+        suite_eyebrow: "Integrated Platform Modules",
+        suite_heading: "End-to-End Quantitative Assurance from Assay to Shift Execution",
+        suite_sub: "AURIMAC™ connects geochemical governance, 3D spatial valuation, and live operational control inside a unified cloud-synchronized workspace.",
+        card1_title: "Automated Geochemical Assurance",
+        card1_desc: "Cloud AI document extraction and automated QA/QC verification for laboratory assay certificates, flagging accreditation gaps, instrumental anomalies, and compliance deviations under ISO/IEC 17025, JORC, and NI 43-101 frameworks.",
+        card1_tag_a: "LIMS & Assay AI",
+        card1_tag_b: "ISO 17025 / JORC",
+        card2_title: "3D Geodesic Digital Twin",
+        card2_desc: "Interactive spatial verification of concession boundaries, excavation geometries, and georeferenced sampling networks in true metric coordinates to establish auditable subsurface volume baselines.",
+        card2_tag_a: "Spatial Volumetrics",
+        card2_tag_b: "3D Reconciliation",
+        card3_title: "Risk-Adjusted Valuation & Due Diligence",
+        card3_desc: "Quantitative reconciliation engine benchmarking external resource and financial projections against verified physical reality, fleet capital requirements, and international VALMIN and CIMVAL valuation governance.",
+        card3_tag_a: "Capital Governance",
+        card3_tag_b: "VALMIN / CIMVAL",
+        card4_title: "Tactical Fleet & Fuel Optimization",
+        card4_desc: "Physics-informed shift dispatch and haulage routing algorithms designed to minimize specific fuel consumption (L/m³) across variable terrain, haul gradients, and daily equipment availability constraints.",
+        card4_tag_a: "Kinematic Dispatch",
+        card4_tag_b: "Shift Efficiency",
+        card5_title: "Yield Shield & Fuel Reconciliation",
+        card5_desc: "Hydrodynamic feed-rate governance to protect fine-mineral recovery in washing circuits, paired with automated fuel ledger reconciliation to isolate operational variances and unaccounted losses in real time.",
+        card5_tag_a: "Recovery Control",
+        card5_tag_b: "Variance Detection",
+        card6_title: "Hybrid Edge-to-Cloud AI Architecture",
+        card6_desc: "Field nodes operate seamlessly during intermittent mine-site connectivity, synchronizing telemetry, spatial logs, and assay documents to scalable cloud infrastructure for multimodal AI extraction and continuous ML model training.",
+        card6_tag_a: "Cloud AI & Telemetry",
+        card6_tag_b: "Offline-Resilient Edge",
+        notice_title: "Platform Architecture: ",
+        notice_desc: "AURIMAC™ is delivered as a multi-tenant B2B cloud SaaS platform with optional offline-resilient edge synchronization for remote mining operations.",
+        notice_cta: "Open Client Portal →",
+        footer_copy: "© 2026 AURIMAC™. All rights reserved. Santa Cruz de la Sierra — La Paz, Bolivia.",
+        footer_portal: "Client Portal",
+        footer_privacy: "Privacy Policy",
+        footer_terms: "Terms of Service"
       },
       es: {
-        brand_sub: "Sistemas Expertos",
+        page_title: "AURIMAC™ | Plataforma Híbrida Cloud-Edge de Inteligencia Minera e IA Fiduciaria",
+        brand_sub: "Plataforma IA Minera",
+        nav_app_btn: "Portal Clientes",
         nav_contact_btn: "Contacto",
-        hero_badge: "Motor de Optimización Industrial Off-Grid",
-        hero_h1_pre: "Optimización Adaptativa de Diésel y",
-        hero_h1_span: "Recuperación de Oro.",
-        hero_p: "Sistema experto industrial que combina modelos físicos de balance de masa con analítica de Machine Learning sobre telemetría para operaciones mineras aluviales y de cielo abierto.",
-        check_1: "Cero Dependencia de la Nube",
-        check_2: "Nodos Industriales 100% Off-Grid",
-        check_3: "Motor Matemático Determinístico",
-        card1_title: "Optimización de Flota y Diésel",
-        card1_desc: "Algoritmos cinemáticos de despacho basados en curvas termodinámicas para minimizar el consumo específico de combustible (L/m³) bajo cuotas diarias, eliminando colas en pala.",
-        card2_title: "Escudo de Recuperación en Colas",
-        card2_desc: "Modelado gravimétrico basado en mecánica de fluidos avanzada para balancear la densidad de pulpa en plantas de lavado, evitando la fuga de oro fino a las colas.",
-        card3_title: "Auditoría de Combustible y Fugas",
-        card3_desc: "Conciliación cruzada entre el consumo cinemático teórico del frente de extracción y el despacho real en surtidor para identificar de inmediato mermas, desvíos y consumos no justificados.",
-        card4_title: "Nodos Industriales Off-Grid",
-        card4_desc: "Arquitectura de cómputo local (Edge Computing) en contenedores Docker, diseñada para operar en campamentos aislados sin internet satelital ni señal celular.",
-        card5_title: "Sistemas Expertos para Minería",
-        card5_desc: "Lógica determinística que integra factores de esponjamiento de grava aluvial, resistencia a la rodadura en barro y disponibilidad mecánica real de los equipos.",
-        card6_title: "Telemetría y Analítica Predictiva",
-        card6_desc: "Infraestructura espacial de series de tiempo preparada para ingestar telemetría GPS continua y entrenar modelos heurísticos y de Machine Learning para la detección adaptativa de anomalías.",
-        preview_title: "Tablero de Comando Táctico y Conciliación",
-        preview_desc: "Transforme datos cinemáticos crudos en claridad financiera ejecutiva. La interfaz local provee puentes de liquidez en tiempo real, auditorías determinísticas de combustible y asignación dinámica de flota sin requerir conexión a la nube.",
-        notice_title: "Aviso de Despliegue: ",
-        notice_desc: "AURIMAC™ se instala exclusivamente mediante hardware industrial local y auditorías especializadas de ingeniería en planta.",
-        notice_cta: "Solicitar Auditoría Técnica →"
+        hero_badge: "Plataforma SaaS Híbrida Edge-to-Cloud para Minería",
+        hero_h1_pre: "Inteligencia Minera Fiduciaria y Optimización",
+        hero_h1_span: "Operativa.",
+        hero_p: "Plataforma B2B SaaS escalable que integra cumplimiento geoquímico automatizado, conciliación espacial 3D, valoración de capital ajustada por riesgo y optimización de flota basada en telemetría para minería aluvial y a cielo abierto.",
+        hero_cta_app: "Abrir Plataforma →",
+        hero_cta_demo: "Solicitar Acceso",
+        check_1: "Sincronización Híbrida Edge-to-Cloud",
+        check_2: "Estándares JORC / NI 43-101 / VALMIN",
+        check_3: "Motor IA y Físico-Cuantitativo",
+        suite_eyebrow: "Módulos Integrados de la Plataforma",
+        suite_heading: "Aseguramiento Cuantitativo Integral desde el Laboratorio hasta el Turno",
+        suite_sub: "AURIMAC™ unifica la gobernanza geoquímica, la valoración espacial 3D y el comando operativo en un entorno SaaS sincronizado en la nube.",
+        card1_title: "Aseguramiento Geoquímico Automatizado",
+        card1_desc: "Extracción documental con IA en la nube y verificación QA/QC automatizada de certificados de ensayo, detectando brechas de acreditación, anomalías instrumentales y desvíos frente a ISO/IEC 17025, JORC y NI 43-101.",
+        card1_tag_a: "IA para LIMS y Ensayos",
+        card1_tag_b: "ISO 17025 / JORC",
+        card2_title: "Gemelo Geodésico Digital 3D",
+        card2_desc: "Verificación espacial interactiva de perímetros de concesión, geometrías de excavación y redes de muestreo georreferenciadas en coordenadas métricas reales para establecer líneas base volumétricas verificables.",
+        card2_tag_a: "Volumetría Espacial",
+        card2_tag_b: "Conciliación 3D",
+        card3_title: "Valoración Ajustada por Riesgo y M&A",
+        card3_desc: "Motor de conciliación cuantitativa que contrasta proyecciones técnicas y financieras externas contra la realidad física verificada, requerimientos de flota y gobernanza de valoración VALMIN y CIMVAL.",
+        card3_tag_a: "Gobernanza de Capital",
+        card3_tag_b: "VALMIN / CIMVAL",
+        card4_title: "Optimización Táctica de Flota y Diésel",
+        card4_desc: "Algoritmos de despacho y ruteo basados en física operacional para minimizar el consumo específico de combustible (L/m³) frente a pendientes, condiciones de vía y disponibilidad mecánica diaria.",
+        card4_tag_a: "Despacho Cinemático",
+        card4_tag_b: "Eficiencia de Turno",
+        card5_title: "Escudo de Recuperación y Combustible",
+        card5_desc: "Control hidrodinámico del caudal de alimentación para proteger la recuperación de mineral fino en planta, combinado con conciliación automatizada de combustible para aislar desvíos operativos en tiempo real.",
+        card5_tag_a: "Control Metalúrgico",
+        card5_tag_b: "Detección de Desvíos",
+        card6_title: "Arquitectura IA Híbrida Edge-to-Cloud",
+        card6_desc: "Nodos de campo con operación resiliente ante conectividad intermitente que sincronizan telemetría, registros espaciales y certificados con infraestructura cloud escalable para extracción IA multimodal y entrenamiento continuo de modelos ML.",
+        card6_tag_a: "IA Cloud y Telemetría",
+        card6_tag_b: "Edge Resiliente Offline",
+        notice_title: "Arquitectura de Despliegue: ",
+        notice_desc: "AURIMAC™ se entrega como plataforma B2B SaaS multi-tenant en la nube con sincronización opcional en nodos locales resilientes para operaciones mineras remotas.",
+        notice_cta: "Abrir Portal Clientes →",
+        footer_copy: "© 2026 AURIMAC™. Todos los derechos reservados. Santa Cruz de la Sierra — La Paz, Bolivia.",
+        footer_portal: "Portal Clientes",
+        footer_privacy: "Política de Privacidad",
+        footer_terms: "Términos de Servicio"
       },
       zh: {
-        brand_sub: "工业专家系统",
+        page_title: "AURIMAC™ | 云边协同矿业智能与受托AI平台",
+        brand_sub: "矿业智能平台",
+        nav_app_btn: "客户平台",
         nav_contact_btn: "联系我们",
-        hero_badge: "离线工业级矿山智能运筹引擎",
-        hero_h1_pre: "适应性砂金重选与柴油油耗",
-        hero_h1_span: "智能优化系统。",
-        hero_p: "融合确定性物理质量平衡模型与机器学习时序遥测分析的露天与水采砂金矿工业级专家决策系统。",
-        check_1: "零云端依赖 / 绝密私有",
-        check_2: "100% 物理隔离边缘节点",
-        check_3: "确定性数学求解器",
-        card1_title: "车铲调度与柴油油耗优化",
-        card1_desc: "基于重载动力学与热力学工况曲线的高效调度算法，在严格轮班燃油配额下实现单方油耗（L/m³）最小化，杜绝铲车等待与排队瓶颈。",
-        card2_title: "洗选水动力学与尾矿防流失",
-        card2_desc: "应用流体沉降动力学高级模型动态调控洗矿机矿浆浓度，在最大化处理量的同时，彻底阻断微细粒金进入尾矿流失。",
-        card3_title: "燃油审计与异常消耗溯源",
-        card3_desc: "对现场理论运动学油耗与油库实际加油记录进行实时交叉核验，精准定位非正常路线偏差、管道泄漏及未授权燃油损耗。",
-        card4_title: "离线工业级边缘计算节点",
-        card4_desc: "采用高安全性Docker容器化部署的本地边缘计算一体机，专为无卫星、无移动信号的偏远热带雨林及安第斯矿区营地打造。",
-        card5_title: "砂金开采物理专家系统",
-        card5_desc: "融合砂金矿石松散系数、泥泞道路滚动阻力系数及重型机械实际完好率的确定性工程决策逻辑。",
-        card6_title: "高频遥测与预测性AI底座",
-        card6_desc: "具备时序空间数据处理能力的工业数据底座，支持接入高频GPS遥测数据，为本地化机器学习与启发式模型提供坚实支撑，实现自适应异常检测。",
-        preview_title: "战术指挥与数据核算控制台",
-        preview_desc: "将原始运动学数据转化为高管级财务洞察。离线边缘终端提供实时的毛利至净利现金桥分析、确定性燃油审计及动态车队调度，完全无需云端网络连接。",
-        notice_title: "部署说明：",
-        notice_desc: "AURIMAC™ 仅通过本地专用工业硬件一体机部署及现场工程诊断服务交付。",
-        notice_cta: "申请现场技术审计 →"
+        hero_badge: "云边协同矿业智能 B2B SaaS 平台",
+        hero_h1_pre: "受托级矿业AI与生产运营",
+        hero_h1_span: "智能优化。",
+        hero_p: "可扩展的 B2B SaaS 平台，融合自动化地球化学合规核验、三维空间体积核算、风险调整资本估值与基于遥测的车队调度优化，全面赋能露天及砂金矿运营。",
+        hero_cta_app: "进入平台 →",
+        hero_cta_demo: "申请访问权限",
+        check_1: "云边协同弹性同步",
+        check_2: "兼容 JORC / NI 43-101 / VALMIN",
+        check_3: "AI与物理耦合决策引擎",
+        suite_eyebrow: "平台核心模块",
+        suite_heading: "从化验单核查到班次执行的全链路量化保障",
+        suite_sub: "AURIMAC™ 在统一的云同步工作台内打通地球化学治理、三维空间估值与现场战术调度。",
+        card1_title: "自动化地球化学合规保障",
+        card1_desc: "结合云端多模态AI文档解析与自动化 QA/QC 校验机制，依据 ISO/IEC 17025、JORC 与 NI 43-101 框架识别实验室资质缺口、仪器读数异常及合规偏差。",
+        card1_tag_a: "LIMS 与化验单 AI",
+        card1_tag_b: "ISO 17025 / JORC",
+        card2_title: "三维大地测量数字孪生",
+        card2_desc: "在真实米制投影坐标系下对矿权边界、采掘几何形态及空间采样点网进行交互式核验，建立可追溯的地下体积与储量基准。",
+        card2_tag_a: "三维空间体积核算",
+        card2_tag_b: "空间对账",
+        card3_title: "风险调整估值与并购尽调",
+        card3_desc: "定量对账引擎，将外部资源与财务预测与经核验的物理现实、车队资本需求及 VALMIN / CIMVAL 国际估值治理准则进行基准比对。",
+        card3_tag_a: "资本治理",
+        card3_tag_b: "VALMIN / CIMVAL",
+        card4_title: "战术车队调度与油耗优化",
+        card4_desc: "基于物理工况的班次调度与运输路径算法，综合道路坡度、路况与设备完好率约束，最小化单位立方米燃油消耗（L/m³）。",
+        card4_tag_a: "动力学车队调度",
+        card4_tag_b: "班次能效优化",
+        card5_title: "回收率防护与燃油对账",
+        card5_desc: "通过流体动力学给矿速率控制保护洗选回路中的微细粒矿物回收，并结合自动化燃油台账核对实时锁定运营偏差与异常损耗。",
+        card5_tag_a: "回收率控制",
+        card5_tag_b: "异常偏差识别",
+        card6_title: "云边协同 AI 基础设施架构",
+        card6_desc: "矿区边缘节点在弱网或断网环境下稳定运行，并自动将遥测数据、空间日志及化验文件同步至可扩展云端架构，驱动多模态AI解析与机器学习模型持续训练。",
+        card6_tag_a: "云端 AI 与遥测",
+        card6_tag_b: "断网韧性边缘节点",
+        notice_title: "部署架构：",
+        notice_desc: "AURIMAC™ 以多租户 B2B 云端 SaaS 平台形式交付，并为偏远矿区提供可选的离线韧性边缘节点同步能力。",
+        notice_cta: "打开客户平台 →",
+        footer_copy: "© 2026 AURIMAC™. 保留所有权利。玻利维亚 圣克鲁斯 — 拉巴斯。",
+        footer_portal: "客户平台",
+        footer_privacy: "隐私政策",
+        footer_terms: "服务条款"
       }
     };
 
+    const elementMap = [
+      ['brand-sub', 'brand_sub'],
+      ['nav-app-btn', 'nav_app_btn'],
+      ['nav-contact-btn', 'nav_contact_btn'],
+      ['hero-badge', 'hero_badge'],
+      ['hero-h1-pre', 'hero_h1_pre'],
+      ['hero-h1-span', 'hero_h1_span'],
+      ['hero-p', 'hero_p'],
+      ['hero-cta-app', 'hero_cta_app'],
+      ['hero-cta-demo', 'hero_cta_demo'],
+      ['check-1', 'check_1'],
+      ['check-2', 'check_2'],
+      ['check-3', 'check_3'],
+      ['suite-eyebrow', 'suite_eyebrow'],
+      ['suite-heading', 'suite_heading'],
+      ['suite-sub', 'suite_sub'],
+      ['card1-title', 'card1_title'],
+      ['card1-desc', 'card1_desc'],
+      ['card1-tag-a', 'card1_tag_a'],
+      ['card1-tag-b', 'card1_tag_b'],
+      ['card2-title', 'card2_title'],
+      ['card2-desc', 'card2_desc'],
+      ['card2-tag-a', 'card2_tag_a'],
+      ['card2-tag-b', 'card2_tag_b'],
+      ['card3-title', 'card3_title'],
+      ['card3-desc', 'card3_desc'],
+      ['card3-tag-a', 'card3_tag_a'],
+      ['card3-tag-b', 'card3_tag_b'],
+      ['card4-title', 'card4_title'],
+      ['card4-desc', 'card4_desc'],
+      ['card4-tag-a', 'card4_tag_a'],
+      ['card4-tag-b', 'card4_tag_b'],
+      ['card5-title', 'card5_title'],
+      ['card5-desc', 'card5_desc'],
+      ['card5-tag-a', 'card5_tag_a'],
+      ['card5-tag-b', 'card5_tag_b'],
+      ['card6-title', 'card6_title'],
+      ['card6-desc', 'card6_desc'],
+      ['card6-tag-a', 'card6_tag_a'],
+      ['card6-tag-b', 'card6_tag_b'],
+      ['notice-title', 'notice_title'],
+      ['notice-desc', 'notice_desc'],
+      ['notice-cta', 'notice_cta'],
+      ['footer-copy', 'footer_copy'],
+      ['footer-portal', 'footer_portal'],
+      ['footer-privacy', 'footer_privacy'],
+      ['footer-terms', 'footer_terms']
+    ];
+
     function setLanguage(lang) {
       if (!translations[lang]) lang = 'en';
-      
       const t = translations[lang];
-      document.getElementById('brand-sub').textContent = t.brand_sub;
-      document.getElementById('nav-contact-btn').textContent = t.nav_contact_btn;
-      document.getElementById('hero-badge').textContent = t.hero_badge;
-      document.getElementById('hero-h1-pre').textContent = t.hero_h1_pre;
-      document.getElementById('hero-h1-span').textContent = t.hero_h1_span;
-      document.getElementById('hero-p').textContent = t.hero_p;
-      document.getElementById('check-1').textContent = t.check_1;
-      document.getElementById('check-2').textContent = t.check_2;
-      document.getElementById('check-3').textContent = t.check_3;
-      document.getElementById('card1-title').textContent = t.card1_title;
-      document.getElementById('card1-desc').textContent = t.card1_desc;
-      document.getElementById('card2-title').textContent = t.card2_title;
-      document.getElementById('card2-desc').textContent = t.card2_desc;
-      document.getElementById('card3-title').textContent = t.card3_title;
-      document.getElementById('card3-desc').textContent = t.card3_desc;
-      document.getElementById('card4-title').textContent = t.card4_title;
-      document.getElementById('card4-desc').textContent = t.card4_desc;
-      document.getElementById('card5-title').textContent = t.card5_title;
-      document.getElementById('card5-desc').textContent = t.card5_desc;
-      document.getElementById('card6-title').textContent = t.card6_title;
-      document.getElementById('card6-desc').textContent = t.card6_desc;
-      document.getElementById('notice-title').textContent = t.notice_title;
-      document.getElementById('notice-desc').textContent = t.notice_desc;
-      document.getElementById('notice-cta').textContent = t.notice_cta;
 
-      // Update switcher active states
+      document.documentElement.lang = lang;
+      document.title = t.page_title;
+
+      elementMap.forEach(([id, key]) => {
+        const el = document.getElementById(id);
+        if (el && t[key] !== undefined) {
+          el.textContent = t[key];
+        }
+      });
+
       ['en', 'es', 'zh'].forEach(l => {
         const btn = document.getElementById(`lang-btn-${l}`);
         if (l === lang) {
@@ -389,7 +560,31 @@
       localStorage.setItem('aurimac_lang', lang);
     }
 
-    // Zero-latency language initialization
+    function openLegalModal(type) {
+      closeLegalModal();
+      const modal = document.getElementById(`modal-${type}`);
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeLegalModal() {
+      ['privacy', 'terms'].forEach(type => {
+        const modal = document.getElementById(`modal-${type}`);
+        if (modal) {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        }
+      });
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLegalModal();
+    });
+
     document.addEventListener('DOMContentLoaded', () => {
       const savedLang = localStorage.getItem('aurimac_lang');
       if (savedLang && translations[savedLang]) {
@@ -404,6 +599,9 @@
           setLanguage('en');
         }
       }
+
+      if (window.location.hash === '#privacy') openLegalModal('privacy');
+      if (window.location.hash === '#terms') openLegalModal('terms');
     });
   </script>
 
