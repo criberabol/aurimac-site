@@ -160,7 +160,7 @@
       </p>
     </div>
 
-    <!-- 6-Card Enterprise Capabilities Matrix (2 Rows of 3 Cards) -->
+    <!-- 6-Card Enterprise Capabilities Matrix (100% Original Moat-Protected Cards) -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
 
       <!-- Card 01: Automated Geochemical Assurance -->
@@ -267,6 +267,39 @@
 
     </div>
 
+    <!-- Founder Section (Strictly Aligned to LinkedIn + Concise MILP Context) -->
+    <div id="founder" class="mt-16 lg:mt-20 scroll-mt-24">
+      <div class="max-w-3xl space-y-2">
+        <div id="team-eyebrow" class="text-xs font-mono uppercase tracking-widest text-blue-400 font-semibold">
+          Founder
+        </div>
+        <h2 id="team-heading" class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          Industrial AI, Applied Data Science &amp; Mathematical Optimization
+        </h2>
+      </div>
+
+      <div class="mt-6 max-w-3xl">
+        <div class="card-bg p-7 rounded-xl border border-gray-800/80 flex flex-col justify-between space-y-4 hover:border-blue-500/40 transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <h3 class="text-lg font-bold text-white">Stefano Ribera</h3>
+                <p id="f1-role" class="text-xs font-mono text-amber-400 uppercase tracking-wider">Founder &amp; AI Engineer • Ex-LANL Physics Data Analyst</p>
+              </div>
+              <span class="w-10 h-10 rounded-full bg-blue-500/15 border border-blue-500/30 flex items-center justify-center text-blue-400 font-heading font-bold text-sm flex-shrink-0">SR</span>
+            </div>
+            <p id="f1-bio" class="text-xs sm:text-sm text-gray-400 font-light leading-relaxed">
+              AI engineer and applied data analyst—formerly at Los Alamos National Laboratory developing C++ and Bayesian pulse-reconstruction pipelines under high-noise physics conditions, with industrial ML and Google Cloud pipeline experience. Leads AURIMAC™, uniting multimodal Cloud AI document pipelines, 3D spatial reconciliation, risk-adjusted capital modeling, and mixed-integer linear programming (MILP) operational optimization.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-gray-800/70 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+            <a href="mailto:sribera@aurimac.com" class="text-gray-300 hover:text-white transition-colors">sribera@aurimac.com</a>
+            <a href="https://www.linkedin.com/in/stefano-ribera-851454294/" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:text-blue-300 font-semibold">LinkedIn Profile &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- Cloud & Edge SaaS Deployment Notice -->
     <div class="mt-12 p-6 rounded-xl bg-gray-900/60 border border-gray-800 text-xs sm:text-sm text-gray-400 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
       <div>
@@ -288,16 +321,16 @@
       </div>
       <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono">
         <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="footer-portal" class="hover:text-gray-300 transition-colors">Client Portal</a>
+        <a href="#founder" id="footer-founder" class="hover:text-gray-300 transition-colors">Founder</a>
         <a href="#privacy" onclick="openLegalModal('privacy'); return false;" id="footer-privacy" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
         <a href="#terms" onclick="openLegalModal('terms'); return false;" id="footer-terms" class="hover:text-gray-300 transition-colors">Terms of Service</a>
-        <!-- UPDATE HREF ONCE OFFICIAL LINKEDIN COMPANY PAGE SLUG IS CONFIRMED -->
-        <a href="https://www.linkedin.com/company/aurimac/" target="_blank" rel="noopener noreferrer" class="hover:text-gray-300 transition-colors">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/stefano-ribera-851454294/" target="_blank" rel="noopener noreferrer" class="hover:text-gray-300 transition-colors">LinkedIn</a>
         <a href="mailto:info@aurimac.com" class="hover:text-gray-300 transition-colors">info@aurimac.com</a>
       </div>
     </div>
   </footer>
 
-  <!-- Legal Modal: Privacy Policy (Zero-404, Crawl-Accessible DOM Content) -->
+  <!-- Legal Modal: Privacy Policy -->
   <div id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" class="hidden fixed inset-0 z-[100] items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="if(event.target === this) closeLegalModal()">
     <div class="bg-[#0B0F19] border border-gray-800 rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
       <div class="flex items-center justify-between px-6 py-4 border-b border-gray-800">
@@ -315,7 +348,7 @@
     </div>
   </div>
 
-  <!-- Legal Modal: Terms of Service (Zero-404, Crawl-Accessible DOM Content) -->
+  <!-- Legal Modal: Terms of Service -->
   <div id="modal-terms" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title" class="hidden fixed inset-0 z-[100] items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="if(event.target === this) closeLegalModal()">
     <div class="bg-[#0B0F19] border border-gray-800 rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
       <div class="flex items-center justify-between px-6 py-4 border-b border-gray-800">
@@ -377,11 +410,16 @@
         card6_desc: "Field nodes operate seamlessly during intermittent mine-site connectivity, synchronizing telemetry, spatial logs, and assay documents to scalable cloud infrastructure for multimodal AI extraction and continuous ML model training.",
         card6_tag_a: "Cloud AI & Telemetry",
         card6_tag_b: "Offline-Resilient Edge",
+        team_eyebrow: "Founder",
+        team_heading: "Industrial AI, Applied Data Science & Mathematical Optimization",
+        f1_role: "Founder & AI Engineer • Ex-LANL Physics Data Analyst",
+        f1_bio: "AI engineer and applied data analyst—formerly at Los Alamos National Laboratory developing C++ and Bayesian pulse-reconstruction pipelines under high-noise physics conditions, with industrial ML and Google Cloud pipeline experience. Leads AURIMAC™, uniting multimodal Cloud AI document pipelines, 3D spatial reconciliation, risk-adjusted capital modeling, and mixed-integer linear programming (MILP) operational optimization.",
         notice_title: "Platform Architecture: ",
         notice_desc: "AURIMAC™ is delivered as a multi-tenant B2B cloud SaaS platform with optional offline-resilient edge synchronization for remote mining operations.",
         notice_cta: "Open Client Portal →",
         footer_copy: "© 2026 AURIMAC™. All rights reserved. Santa Cruz de la Sierra — La Paz, Bolivia.",
         footer_portal: "Client Portal",
+        footer_founder: "Founder",
         footer_privacy: "Privacy Policy",
         footer_terms: "Terms of Service"
       },
@@ -426,11 +464,16 @@
         card6_desc: "Nodos de campo con operación resiliente ante conectividad intermitente que sincronizan telemetría, registros espaciales y certificados con infraestructura cloud escalable para extracción IA multimodal y entrenamiento continuo de modelos ML.",
         card6_tag_a: "IA Cloud y Telemetría",
         card6_tag_b: "Edge Resiliente Offline",
+        team_eyebrow: "Fundador",
+        team_heading: "IA Industrial, Ciencia de Datos Aplicada y Optimización Matemática",
+        f1_role: "Fundador e Ingeniero de IA • Ex-Analista de Datos Físicos en LANL",
+        f1_bio: "Ingeniero de IA y analista de datos aplicados—anteriormente en Los Alamos National Laboratory desarrollando pipelines en C++ y reconstrucción bayesiana de pulsos bajo condiciones físicas de alto ruido, con experiencia en ML industrial y pipelines sobre Google Cloud. Lidera AURIMAC™, integrando extracción documental multimodal en la nube, conciliación espacial 3D, modelado de capital ajustado por riesgo y optimización operativa mediante programación lineal entera mixta (MILP).",
         notice_title: "Arquitectura de Despliegue: ",
         notice_desc: "AURIMAC™ se entrega como plataforma B2B SaaS multi-tenant en la nube con sincronización opcional en nodos locales resilientes para operaciones mineras remotas.",
         notice_cta: "Abrir Portal Clientes →",
         footer_copy: "© 2026 AURIMAC™. Todos los derechos reservados. Santa Cruz de la Sierra — La Paz, Bolivia.",
         footer_portal: "Portal Clientes",
+        footer_founder: "Fundador",
         footer_privacy: "Política de Privacidad",
         footer_terms: "Términos de Servicio"
       },
@@ -475,11 +518,16 @@
         card6_desc: "矿区边缘节点在弱网或断网环境下稳定运行，并自动将遥测数据、空间日志及化验文件同步至可扩展云端架构，驱动多模态AI解析与机器学习模型持续训练。",
         card6_tag_a: "云端 AI 与遥测",
         card6_tag_b: "断网韧性边缘节点",
+        team_eyebrow: "创始人",
+        team_heading: "工业 AI、应用数据科学与数学优化",
+        f1_role: "创始人兼 AI 工程师 • 前洛斯阿拉莫斯国家实验室 (LANL) 物理数据分析师",
+        f1_bio: "AI 工程师与应用数据分析师——曾任美国洛斯阿拉莫斯国家实验室（LANL）物理数据分析师（负责高噪声物理条件下的 C++ 与贝叶斯脉冲重建流水线），并具备工业机器学习与 Google Cloud 数据流水线经验。主导 AURIMAC™ 平台研发，融合云端多模态 AI 文档解析、三维空间对账、风险调整资本建模与混合整数线性规划（MILP）运营优化。",
         notice_title: "部署架构：",
         notice_desc: "AURIMAC™ 以多租户 B2B 云端 SaaS 平台形式交付，并为偏远矿区提供可选的离线韧性边缘节点同步能力。",
         notice_cta: "打开客户平台 →",
         footer_copy: "© 2026 AURIMAC™. 保留所有权利。玻利维亚 圣克鲁斯 — 拉巴斯。",
         footer_portal: "客户平台",
+        footer_founder: "创始人",
         footer_privacy: "隐私政策",
         footer_terms: "服务条款"
       }
@@ -525,11 +573,16 @@
       ['card6-desc', 'card6_desc'],
       ['card6-tag-a', 'card6_tag_a'],
       ['card6-tag-b', 'card6_tag_b'],
+      ['team-eyebrow', 'team_eyebrow'],
+      ['team-heading', 'team_heading'],
+      ['f1-role', 'f1_role'],
+      ['f1-bio', 'f1_bio'],
       ['notice-title', 'notice_title'],
       ['notice-desc', 'notice_desc'],
       ['notice-cta', 'notice_cta'],
       ['footer-copy', 'footer_copy'],
       ['footer-portal', 'footer_portal'],
+      ['footer-founder', 'footer_founder'],
       ['footer-privacy', 'footer_privacy'],
       ['footer-terms', 'footer_terms']
     ];
