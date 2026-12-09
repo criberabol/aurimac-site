@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AURIMAC™ | Hybrid Cloud-Edge Mining Intelligence &amp; Fiduciary AI Platform</title>
-  <meta name="description" content="Scalable B2B SaaS and AI intelligence platform for mining compliance, automated geochemical assurance, 3D volumetric reconciliation, risk-adjusted capital valuation, and telemetry-driven fleet optimization.">
-  <meta property="og:title" content="AURIMAC™ | Mining Intelligence &amp; Fiduciary AI Platform">
-  <meta property="og:description" content="Hybrid Edge-to-Cloud B2B SaaS platform uniting automated geochemical assurance, 3D spatial reconciliation, risk-adjusted valuation, and operational fleet telemetry.">
+  <title>AURIMAC™ | Hybrid Cloud-Edge Mining Intelligence &amp; Fiduciary AI SaaS</title>
+  <meta name="description" content="Scalable B2B Cloud SaaS platform powered by Google Cloud &amp; Vertex AI (Gemini) for automated geochemical assurance, 3D spatial volumetrics, VALMIN valuation, mineral commercialization, stockpile blending MILP, and fleet optimization.">
+  <meta property="og:title" content="AURIMAC™ | Mining Intelligence &amp; Fiduciary AI SaaS Platform">
+  <meta property="og:description" content="Multi-tenant B2B SaaS uniting Gemini multimodal geochemical assurance, 3D SFCGAL reconciliation, smelter NSR &amp; stockpile blending optimization, and fleet telemetry.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aurimac.com">
 
@@ -19,14 +19,14 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     body {
       font-family: 'Inter', sans-serif;
       background-color: #07090E;
       background-image: radial-gradient(circle at 20% 15%, rgba(37, 99, 235, 0.08) 0%, rgba(7, 9, 14, 1) 60%),
-                        radial-gradient(circle at 80% 80%, rgba(245, 158, 11, 0.04) 0%, rgba(7, 9, 14, 1) 50%);
+                        radial-gradient(circle at 80% 80%, rgba(245, 158, 11, 0.05) 0%, rgba(7, 9, 14, 1) 50%);
     }
     h1, h2, h3, .font-heading { font-family: 'Space Grotesk', sans-serif; }
     .gold-gradient {
@@ -34,13 +34,8 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .blue-gradient {
-      background: linear-gradient(135deg, #60A5FA 0%, #2563EB 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
     .card-bg {
-      background-color: rgba(17, 24, 39, 0.65);
+      background-color: rgba(17, 24, 39, 0.68);
       backdrop-filter: blur(12px);
     }
   </style>
@@ -57,13 +52,18 @@
         <div class="flex items-center space-x-2 truncate">
           <span class="text-lg sm:text-2xl font-bold tracking-wide sm:tracking-wider font-heading text-white whitespace-nowrap">AURIMAC<span class="text-amber-500">™</span></span>
           <span id="brand-sub" class="hidden lg:inline-block text-[11px] uppercase tracking-widest px-2.5 py-0.5 rounded bg-blue-500/10 text-blue-400 font-semibold border border-blue-500/20">
-            Mining AI Platform
+            B2B Mining AI SaaS
           </span>
         </div>
       </a>
 
-      <!-- Controls: Trilingual Switcher + Client Portal + Contact -->
+      <!-- Navigation Links + Trilingual Switcher + Live App CTA -->
       <div class="flex items-center space-x-1.5 sm:space-x-3 flex-shrink-0">
+        <nav class="hidden md:flex items-center space-x-5 text-xs font-medium text-gray-400 mr-2">
+          <a href="#modules" id="nav-link-modules" class="hover:text-white transition-colors">Platform</a>
+          <a href="#saas-tiers" id="nav-link-pricing" class="hover:text-white transition-colors">SaaS Plans</a>
+          <a href="#team" id="nav-link-team" class="hover:text-white transition-colors">Leadership</a>
+        </nav>
 
         <!-- Language Switcher Pill -->
         <div class="flex items-center bg-gray-900/90 border border-gray-800 p-0.5 sm:p-1 rounded-lg text-[11px] sm:text-xs font-mono">
@@ -72,13 +72,13 @@
           <button type="button" onclick="setLanguage('zh')" id="lang-btn-zh" class="px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded transition-all font-semibold">中文</button>
         </div>
 
-        <!-- Client Portal / Live SaaS App CTA -->
-        <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="nav-app-btn" class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider px-2.5 sm:px-4 py-1.5 sm:py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition-all shadow-lg shadow-blue-600/20 whitespace-nowrap">
-          Client Portal
+        <!-- Live SaaS App CTA -->
+        <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="nav-app-btn" class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider px-2.5 sm:px-4 py-1.5 sm:py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-black transition-all shadow-lg shadow-amber-500/20 whitespace-nowrap">
+          Launch Live App
         </a>
 
         <!-- Contact CTA -->
-        <a href="mailto:info@aurimac.com?subject=AURIMAC%20Platform%20Inquiry" id="nav-contact-btn" class="hidden sm:inline-flex text-[11px] sm:text-xs font-semibold uppercase tracking-wider px-3 sm:px-4 py-1.5 sm:py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-black transition-all shadow-lg shadow-amber-500/10 whitespace-nowrap">
+        <a href="mailto:sribera@aurimac.com?subject=AURIMAC%20SaaS%20Inquiry" id="nav-contact-btn" class="hidden sm:inline-flex text-[11px] sm:text-xs font-semibold uppercase tracking-wider px-3 sm:px-4 py-1.5 sm:py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition-all shadow-lg shadow-blue-600/20 whitespace-nowrap">
           Contact
         </a>
       </div>
@@ -89,81 +89,106 @@
   <!-- Main Content -->
   <main class="max-w-7xl mx-auto px-6 py-12 lg:py-20 flex-grow flex flex-col justify-center">
 
-    <!-- Hero Section (2-Column Desktop Split) -->
+    <!-- Hero Section -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
       <!-- Left Column: Value Proposition -->
       <div class="lg:col-span-7 space-y-6">
 
         <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-gray-900 border border-gray-800 text-xs text-gray-300">
-          <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
-          <span id="hero-badge">Hybrid Edge-to-Cloud Mining Intelligence SaaS</span>
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="hero-badge">Live B2B Cloud SaaS • Powered by Google Cloud &amp; Vertex AI (Gemini)</span>
         </div>
 
         <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15]">
-          <span id="hero-h1-pre">Fiduciary Mining AI &amp; Operational</span> <span id="hero-h1-span" class="gold-gradient">Optimization.</span>
+          <span id="hero-h1-pre">Fiduciary Mining AI, Blending &amp;</span> <span id="hero-h1-span" class="gold-gradient">Yield Optimization.</span>
         </h1>
 
         <p id="hero-p" class="text-base sm:text-lg text-gray-300 font-light leading-relaxed max-w-2xl">
-          Scalable B2B SaaS platform uniting automated geochemical compliance, 3D spatial reconciliation, risk-adjusted capital modeling, and telemetry-driven fleet optimization across alluvial and open-pit mining operations.
+          Multi-tenant B2B SaaS platform uniting Gemini multimodal geochemical assurance, 3D metric spatial volumetrics, VALMIN risk-adjusted valuation, smelter NSR &amp; stockpile blending MILP, and telemetry-driven fleet dispatch.
         </p>
 
         <!-- Primary Action Buttons -->
         <div class="pt-1 flex flex-wrap items-center gap-3">
-          <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="hero-cta-app" class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-black text-xs sm:text-sm font-semibold uppercase tracking-wider transition-all shadow-lg shadow-amber-500/15">
-            Launch Platform &rarr;
+          <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="hero-cta-app" class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-black text-xs sm:text-sm font-bold uppercase tracking-wider transition-all shadow-lg shadow-amber-500/20">
+            Launch Live SaaS App (app.aurimac.com) &rarr;
           </a>
-          <a href="mailto:info@aurimac.com?subject=AURIMAC%20Institutional%20Access%20Request" id="hero-cta-demo" class="inline-flex items-center justify-center px-5 py-3 rounded-lg bg-gray-900/90 hover:bg-gray-800 text-gray-200 border border-gray-700 hover:border-blue-500/50 text-xs sm:text-sm font-semibold uppercase tracking-wider transition-all">
-            Request Access
+          <a href="#saas-tiers" id="hero-cta-demo" class="inline-flex items-center justify-center px-5 py-3.5 rounded-lg bg-gray-900/90 hover:bg-gray-800 text-gray-200 border border-gray-700 hover:border-blue-500/50 text-xs sm:text-sm font-semibold uppercase tracking-wider transition-all">
+            View SaaS Plans
           </a>
         </div>
 
+        <!-- Evaluator / Sandbox Callout -->
+        <div class="p-3.5 rounded-xl bg-blue-950/30 border border-blue-500/30 text-xs text-blue-200 flex items-center justify-between gap-3 max-w-2xl">
+          <div>
+            <span class="font-bold text-amber-400 uppercase tracking-wider mr-1.5" id="sandbox-badge">Live Demo Sandbox:</span>
+            <span id="sandbox-desc">Interactive 4-module cloud workspace active 24/7 at <strong class="font-mono text-white">app.aurimac.com</strong> with instant demo access.</span>
+          </div>
+          <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:text-amber-300 font-mono font-semibold whitespace-nowrap">Open &rarr;</a>
+        </div>
+
         <!-- Technical Checkmarks -->
-        <div class="pt-2 flex flex-wrap gap-3 text-xs text-gray-400 font-mono">
+        <div class="pt-1 flex flex-wrap gap-3 text-xs text-gray-400 font-mono">
           <div class="flex items-center space-x-2 bg-gray-900/80 px-3 py-1.5 rounded-md border border-gray-800">
-            <span class="text-blue-400 font-bold">✓</span> <span id="check-1">Hybrid Edge-to-Cloud Sync</span>
+            <span class="text-blue-400 font-bold">✓</span> <span id="check-1">Google Cloud &amp; Vertex AI (Gemini)</span>
           </div>
           <div class="flex items-center space-x-2 bg-gray-900/80 px-3 py-1.5 rounded-md border border-gray-800">
-            <span class="text-blue-400 font-bold">✓</span> <span id="check-2">JORC / NI 43-101 / VALMIN Ready</span>
+            <span class="text-blue-400 font-bold">✓</span> <span id="check-2">JORC / NI 43-101 / ISO 17025</span>
           </div>
           <div class="flex items-center space-x-2 bg-gray-900/80 px-3 py-1.5 rounded-md border border-gray-800">
-            <span class="text-amber-500 font-bold">✓</span> <span id="check-3">AI &amp; Physics-Informed Engine</span>
+            <span class="text-amber-500 font-bold">✓</span> <span id="check-3">3D PostGIS SFCGAL &amp; HiGHS MILP</span>
           </div>
         </div>
 
       </div>
 
-      <!-- Right Column: Industrial Visual -->
-      <div class="lg:col-span-5 flex justify-center">
-        <div class="relative group w-full max-w-lg lg:max-w-none">
-          <div class="absolute -inset-1 bg-gradient-to-r from-blue-600/20 to-amber-500/20 rounded-2xl blur-lg opacity-75 group-hover:opacity-100 transition duration-500"></div>
+      <!-- Right Column: Industrial Visual + Live Telemetry Overlay -->
+      <div class="lg:col-span-5 flex flex-col space-y-4">
+        <div class="relative group w-full max-w-lg lg:max-w-none mx-auto">
+          <div class="absolute -inset-1 bg-gradient-to-r from-blue-600/25 to-amber-500/25 rounded-2xl blur-lg opacity-75 group-hover:opacity-100 transition duration-500"></div>
           <img
             src="Aurimac_machinery.png"
-            alt="AURIMAC Heavy Mining Operations Intelligence"
+            alt="AURIMAC Heavy Mining Operations & Cloud AI Telemetry"
             class="relative w-full aspect-[4/3] object-cover rounded-2xl border border-gray-800/80 shadow-2xl ring-1 ring-white/10"
           >
+        </div>
+
+        <!-- Live Engine Telemetry Strip -->
+        <div class="card-bg rounded-xl border border-gray-800/90 p-4 grid grid-cols-3 gap-3 text-center font-mono">
+          <div class="border-r border-gray-800 pr-2">
+            <div class="text-amber-400 font-bold text-sm sm:text-base">25 AST Rules</div>
+            <div id="stat-1-lbl" class="text-[10px] text-gray-400 uppercase mt-0.5">Symbolic &amp; AI QA/QC</div>
+          </div>
+          <div class="border-r border-gray-800 px-2">
+            <div class="text-emerald-400 font-bold text-sm sm:text-base">3D UTM</div>
+            <div id="stat-2-lbl" class="text-[10px] text-gray-400 uppercase mt-0.5">SFCGAL Volumetrics</div>
+          </div>
+          <div class="pl-2">
+            <div class="text-blue-400 font-bold text-sm sm:text-base">HiGHS MILP</div>
+            <div id="stat-3-lbl" class="text-[10px] text-gray-400 uppercase mt-0.5">Blending &amp; Dispatch</div>
+          </div>
         </div>
       </div>
 
     </div>
 
     <!-- Platform Modules Header -->
-    <div class="mt-16 lg:mt-24 max-w-3xl space-y-2.5">
+    <div id="modules" class="mt-20 lg:mt-28 max-w-3xl space-y-2.5 scroll-mt-24">
       <div id="suite-eyebrow" class="text-xs font-mono uppercase tracking-widest text-blue-400 font-semibold">
-        Integrated Platform Modules
+        Integrated Cloud SaaS Suite
       </div>
       <h2 id="suite-heading" class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-        End-to-End Quantitative Assurance from Assay to Shift Execution
+        End-to-End Quantitative Assurance from Assay Certificate to Smelter Settlement
       </h2>
       <p id="suite-sub" class="text-sm sm:text-base text-gray-400 font-light leading-relaxed">
-        AURIMAC™ connects geochemical governance, 3D spatial valuation, and live operational control inside a unified cloud-synchronized workspace.
+        AURIMAC™ unifies multimodal AI document ingestion, 3D spatial valuation, concentrate stockpile blending, and shift fleet dispatch inside one multi-tenant cloud workspace.
       </p>
     </div>
 
-    <!-- 6-Card Enterprise Capabilities Matrix (2 Rows of 3 Cards) -->
+    <!-- 6-Card Enterprise Capabilities Matrix -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
 
-      <!-- Card 01: Automated Geochemical Assurance -->
+      <!-- Card 01: Automated Geochemical Assurance (Gemini AI) -->
       <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 transition-all flex flex-col justify-between">
         <div class="space-y-3">
           <div class="w-9 h-9 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs font-mono">
@@ -171,11 +196,11 @@
           </div>
           <h3 id="card1-title" class="text-base font-bold text-white tracking-wide">Automated Geochemical Assurance</h3>
           <p id="card1-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Cloud AI document extraction and automated QA/QC verification for laboratory assay certificates, flagging accreditation gaps, instrumental anomalies, and compliance deviations under ISO/IEC 17025, JORC, and NI 43-101 frameworks.
+            Multimodal document extraction via Google Vertex AI (Gemini) paired with deterministic stoichiometric and spectral QA/QC rules to quarantine unaccredited or anomalous laboratory assays under ISO/IEC 17025 and JORC 2012.
           </p>
         </div>
         <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
-          <span id="card1-tag-a">LIMS &amp; Assay AI</span>
+          <span id="card1-tag-a">Gemini Vision + LIMS</span>
           <span id="card1-tag-b">ISO 17025 / JORC</span>
         </div>
       </div>
@@ -188,63 +213,63 @@
           </div>
           <h3 id="card2-title" class="text-base font-bold text-white tracking-wide">3D Geodesic Digital Twin</h3>
           <p id="card2-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Interactive spatial verification of concession boundaries, excavation geometries, and georeferenced sampling networks in true metric coordinates to establish auditable subsurface volume baselines.
+            Interactive WebGL 3D verification of concession boundaries, Delaunay TIN excavation surfaces, and georeferenced sampling intervals in true metric UTM coordinates using PostGIS 3D SFCGAL solids.
           </p>
         </div>
         <div class="pt-2 text-[11px] font-mono text-amber-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
-          <span id="card2-tag-a">Spatial Volumetrics</span>
-          <span id="card2-tag-b">3D Reconciliation</span>
+          <span id="card2-tag-a">SFCGAL 3D Solids</span>
+          <span id="card2-tag-b">Metric UTM Twin</span>
         </div>
       </div>
 
-      <!-- Card 03: Risk-Adjusted Valuation & Due Diligence -->
+      <!-- Card 03: Risk-Adjusted Valuation & M&A (PEA) -->
       <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 transition-all flex flex-col justify-between">
         <div class="space-y-3">
           <div class="w-9 h-9 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs font-mono">
             03
           </div>
-          <h3 id="card3-title" class="text-base font-bold text-white tracking-wide">Risk-Adjusted Valuation &amp; Due Diligence</h3>
+          <h3 id="card3-title" class="text-base font-bold text-white tracking-wide">Risk-Adjusted Valuation &amp; PEA</h3>
           <p id="card3-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Quantitative reconciliation engine benchmarking external resource and financial projections against verified physical reality, fleet capital requirements, and international VALMIN and CIMVAL valuation governance.
+            Automated Preliminary Economic Assessment engine combining IDW2 block interpolation, coupled MILP fleet CAPEX/OPEX sizing, and VALMIN 2015 / CIMVAL 2019 risk-adjusted NPV reconciliation.
           </p>
         </div>
         <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
-          <span id="card3-tag-a">Capital Governance</span>
+          <span id="card3-tag-a">Zero-Based PEA</span>
           <span id="card3-tag-b">VALMIN / CIMVAL</span>
         </div>
       </div>
 
-      <!-- Card 04: Tactical Fleet & Fuel Optimization -->
-      <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 transition-all flex flex-col justify-between">
-        <div class="space-y-3">
-          <div class="w-9 h-9 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs font-mono">
-            04
-          </div>
-          <h3 id="card4-title" class="text-base font-bold text-white tracking-wide">Tactical Fleet &amp; Fuel Optimization</h3>
-          <p id="card4-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Physics-informed shift dispatch and haulage routing algorithms designed to minimize specific fuel consumption (L/m³) across variable terrain, haul gradients, and daily equipment availability constraints.
-          </p>
-        </div>
-        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
-          <span id="card4-tag-a">Kinematic Dispatch</span>
-          <span id="card4-tag-b">Shift Efficiency</span>
-        </div>
-      </div>
-
-      <!-- Card 05: Yield Shield & Fuel Reconciliation -->
+      <!-- Card 04: Commercialization, Dual-Ledger NSR & Stockpile Blending -->
       <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-amber-500/40 hover:shadow-xl hover:shadow-amber-500/5 transition-all flex flex-col justify-between">
         <div class="space-y-3">
           <div class="w-9 h-9 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 font-bold text-xs font-mono">
-            05
+            04
           </div>
-          <h3 id="card5-title" class="text-base font-bold text-white tracking-wide">Yield Shield &amp; Fuel Reconciliation</h3>
-          <p id="card5-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Hydrodynamic feed-rate governance to protect fine-mineral recovery in washing circuits, paired with automated fuel ledger reconciliation to isolate operational variances and unaccounted losses in real time.
+          <h3 id="card4-title" class="text-base font-bold text-white tracking-wide">Smelter NSR &amp; Stockpile Blending MILP</h3>
+          <p id="card4-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
+            Fixed-point dual-ledger liquidation reconciling statutory mining royalties against international smelter offtake NSR (TC/RC, payable curves, umpire splitting limits) and MILP concentrate blending to dilute As/Sb/Bi impurities below port cliffs.
           </p>
         </div>
         <div class="pt-2 text-[11px] font-mono text-amber-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
-          <span id="card5-tag-a">Recovery Control</span>
-          <span id="card5-tag-b">Variance Detection</span>
+          <span id="card4-tag-a">Dual-Ledger NSR</span>
+          <span id="card4-tag-b">HiGHS Blending MILP</span>
+        </div>
+      </div>
+
+      <!-- Card 05: Tactical Fleet, Yield & Fuel Optimization -->
+      <div class="card-bg p-7 rounded-xl border border-gray-800/80 space-y-4 hover:border-blue-500/40 hover:shadow-xl hover:shadow-blue-500/5 transition-all flex flex-col justify-between">
+        <div class="space-y-3">
+          <div class="w-9 h-9 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs font-mono">
+            05
+          </div>
+          <h3 id="card5-title" class="text-base font-bold text-white tracking-wide">Tactical Fleet, Yield &amp; Fuel Audit</h3>
+          <p id="card5-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
+            Physics-informed shift dispatch across 3D haulage graphs paired with Stokes-law SOS2 wash-plant recovery governance and kinematic fuel ledger auditing to eliminate unaccounted diesel losses.
+          </p>
+        </div>
+        <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
+          <span id="card5-tag-a">Kinematic Dispatch</span>
+          <span id="card5-tag-b">Stokes SOS2 Yield</span>
         </div>
       </div>
 
@@ -254,27 +279,143 @@
           <div class="w-9 h-9 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 font-bold text-xs font-mono">
             06
           </div>
-          <h3 id="card6-title" class="text-base font-bold text-white tracking-wide">Hybrid Edge-to-Cloud AI Architecture</h3>
+          <h3 id="card6-title" class="text-base font-bold text-white tracking-wide">Hybrid Edge-to-Cloud Infrastructure</h3>
           <p id="card6-desc" class="text-xs sm:text-sm text-gray-400 leading-relaxed font-light">
-            Field nodes operate seamlessly during intermittent mine-site connectivity, synchronizing telemetry, spatial logs, and assay documents to scalable cloud infrastructure for multimodal AI extraction and continuous ML model training.
+            Offline-resilient mine-site telemetry nodes synchronize weighbridge HMACs, GPS streams, and assay PDFs to Google Cloud &amp; Vertex AI for multimodal extraction, Arrow columnar analytics, and role-gated SaaS delivery.
           </p>
         </div>
         <div class="pt-2 text-[11px] font-mono text-blue-400/80 border-t border-gray-800/60 flex items-center justify-between gap-2">
-          <span id="card6-tag-a">Cloud AI &amp; Telemetry</span>
-          <span id="card6-tag-b">Offline-Resilient Edge</span>
+          <span id="card6-tag-a">Vertex AI &amp; Gemini</span>
+          <span id="card6-tag-b">Edge-to-Cloud Sync</span>
         </div>
       </div>
 
     </div>
 
+    <!-- Scalable B2B SaaS Subscription Plans Section -->
+    <div id="saas-tiers" class="mt-20 lg:mt-28 scroll-mt-24">
+      <div class="max-w-3xl space-y-2.5">
+        <div id="tiers-eyebrow" class="text-xs font-mono uppercase tracking-widest text-amber-400 font-semibold">
+          B2B Cloud SaaS Subscriptions
+        </div>
+        <h2 id="tiers-heading" class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          Role-Scoped Cloud Workspaces for Every Mining Value-Chain Tier
+        </h2>
+        <p id="tiers-sub" class="text-sm sm:text-base text-gray-400 font-light leading-relaxed">
+          Delivered as a zero-install, multi-tenant cloud SaaS subscription with role-based access control and API telemetry ingestion.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+        <!-- Tier 1 -->
+        <div class="card-bg p-7 rounded-xl border border-gray-800/80 flex flex-col justify-between space-y-6">
+          <div class="space-y-3">
+            <span id="t1-badge" class="text-[11px] font-mono uppercase px-2.5 py-1 rounded bg-gray-800 text-gray-300">Operations SaaS</span>
+            <h3 id="t1-title" class="text-lg font-bold text-white">Tactical Mine Operations</h3>
+            <p id="t1-desc" class="text-xs sm:text-sm text-gray-400 font-light leading-relaxed">
+              Shift-level MILP fleet dispatch, Stokes hydrodynamic wash-plant control, and kinematic diesel variance auditing for active mine sites.
+            </p>
+          </div>
+          <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="t1-cta" class="block text-center text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded-lg bg-gray-800 hover:bg-gray-700 text-white border border-gray-700 transition-all">
+            Test in Live Sandbox &rarr;
+          </a>
+        </div>
+
+        <!-- Tier 2 (Highlighted) -->
+        <div class="card-bg p-7 rounded-xl border border-amber-500/50 shadow-xl shadow-amber-500/5 flex flex-col justify-between space-y-6">
+          <div class="space-y-3">
+            <span id="t2-badge" class="text-[11px] font-mono uppercase px-2.5 py-1 rounded bg-amber-500/15 text-amber-400 border border-amber-500/30">Ore Traders &amp; Mills</span>
+            <h3 id="t2-title" class="text-lg font-bold text-white">Commercialization &amp; Blending</h3>
+            <p id="t2-desc" class="text-xs sm:text-sm text-gray-400 font-light leading-relaxed">
+              Dual-ledger statutory royalty &amp; international smelter NSR settlement, umpire assay arbitration, HMAC weighbridge verification, and MILP stockpile blending.
+            </p>
+          </div>
+          <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="t2-cta" class="block text-center text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-black transition-all">
+            Launch Blending Engine &rarr;
+          </a>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="card-bg p-7 rounded-xl border border-gray-800/80 flex flex-col justify-between space-y-6">
+          <div class="space-y-3">
+            <span id="t3-badge" class="text-[11px] font-mono uppercase px-2.5 py-1 rounded bg-blue-500/15 text-blue-400 border border-blue-500/30">Enterprise Cloud</span>
+            <h3 id="t3-title" class="text-lg font-bold text-white">Fiduciary M&amp;A &amp; Full Suite</h3>
+            <p id="t3-desc" class="text-xs sm:text-sm text-gray-400 font-light leading-relaxed">
+              Complete 4-pillar workspace uniting Gemini LIMS certificate extraction, 3D SFCGAL volumetrics, VALMIN risk-adjusted PEA, commercialization, and multi-site cloud APIs.
+            </p>
+          </div>
+          <a href="mailto:sribera@aurimac.com?subject=AURIMAC%20Enterprise%20SaaS%20Subscription" id="t3-cta" class="block text-center text-xs font-semibold uppercase tracking-wider px-4 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition-all">
+            Request Enterprise Tenant &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Founding Leadership & Engineering Team Section (Mandatory Google Verification Signal) -->
+    <div id="team" class="mt-20 lg:mt-28 scroll-mt-24">
+      <div class="max-w-3xl space-y-2.5">
+        <div id="team-eyebrow" class="text-xs font-mono uppercase tracking-widest text-blue-400 font-semibold">
+          Founding Leadership
+        </div>
+        <h2 id="team-heading" class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          Built by Systems Engineers &amp; Empirical Mining Practitioners
+        </h2>
+        <p id="team-sub" class="text-sm sm:text-base text-gray-400 font-light leading-relaxed">
+          Headquartered in Bolivia at the heart of the Andean polymetallic and alluvial mining corridor, combining cloud AI software engineering with field-proven metallurgical economics.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+        <!-- Co-Founder 1: Stefano Ribera -->
+        <div class="card-bg p-7 rounded-xl border border-gray-800/80 flex flex-col justify-between space-y-4 hover:border-blue-500/40 transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <h3 class="text-lg font-bold text-white">Stefano Ribera</h3>
+                <p id="f1-role" class="text-xs font-mono text-amber-400 uppercase tracking-wider">Co-Founder &amp; Chief Technology Officer (CTO)</p>
+              </div>
+              <span class="w-10 h-10 rounded-full bg-blue-500/15 border border-blue-500/30 flex items-center justify-center text-blue-400 font-heading font-bold text-sm">SR</span>
+            </div>
+            <p id="f1-bio" class="text-xs sm:text-sm text-gray-400 font-light leading-relaxed">
+              Leads cloud-native SaaS infrastructure, Google Cloud &amp; Vertex AI (Gemini) multimodal document pipelines, zero-copy Apache Arrow data services, and interactive 3D WebGL analytical interfaces.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-gray-800/70 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+            <a href="mailto:sribera@aurimac.com" class="text-gray-300 hover:text-white transition-colors">sribera@aurimac.com</a>
+            <a href="https://www.linkedin.com/in/stefano-ribera-851454294/" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:text-blue-300 font-semibold">LinkedIn Profile &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Co-Founder 2: César Ribera -->
+        <div class="card-bg p-7 rounded-xl border border-gray-800/80 flex flex-col justify-between space-y-4 hover:border-amber-500/40 transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <h3 class="text-lg font-bold text-white">César Ribera</h3>
+                <p id="f2-role" class="text-xs font-mono text-amber-400 uppercase tracking-wider">Co-Founder &amp; Chief Mining Domain Architect</p>
+              </div>
+              <span class="w-10 h-10 rounded-full bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 font-heading font-bold text-sm">CR</span>
+            </div>
+            <p id="f2-bio" class="text-xs sm:text-sm text-gray-400 font-light leading-relaxed">
+              Architects AURIMAC's relational 3NF–5NF data models, symbolic forward-chaining inference rules, smelter offtake NSR &amp; statutory royalty reconciliation, stockpile blending MILP, and field operations kinematics.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-gray-800/70 flex flex-wrap items-center justify-between gap-2 text-xs font-mono">
+            <a href="mailto:info@aurimac.com" class="text-gray-300 hover:text-white transition-colors">info@aurimac.com</a>
+            <span id="f2-loc" class="text-gray-500">Santa Cruz — La Paz, BO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- Cloud & Edge SaaS Deployment Notice -->
-    <div class="mt-12 p-6 rounded-xl bg-gray-900/60 border border-gray-800 text-xs sm:text-sm text-gray-400 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+    <div class="mt-16 p-6 rounded-xl bg-gray-900/60 border border-gray-800 text-xs sm:text-sm text-gray-400 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
       <div>
-        <span id="notice-title" class="font-semibold text-white uppercase tracking-wider block sm:inline">Platform Architecture: </span>
-        <span id="notice-desc">AURIMAC™ is delivered as a multi-tenant B2B cloud SaaS platform with optional offline-resilient edge synchronization for remote mining operations.</span>
+        <span id="notice-title" class="font-semibold text-white uppercase tracking-wider block sm:inline">Cloud SaaS Architecture: </span>
+        <span id="notice-desc">AURIMAC™ runs as a multi-tenant cloud SaaS platform integrating Google Cloud &amp; Vertex AI (Gemini) with offline-resilient edge synchronization for remote mining operations.</span>
       </div>
       <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="notice-cta" class="text-amber-400 hover:text-amber-300 font-semibold whitespace-nowrap">
-        Open Client Portal &rarr;
+        Open Live Platform &rarr;
       </a>
     </div>
 
@@ -287,12 +428,12 @@
         © 2026 AURIMAC™. All rights reserved. Santa Cruz de la Sierra — La Paz, Bolivia.
       </div>
       <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono">
-        <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="footer-portal" class="hover:text-gray-300 transition-colors">Client Portal</a>
+        <a href="https://app.aurimac.com" target="_blank" rel="noopener noreferrer" id="footer-portal" class="text-amber-400 hover:text-amber-300 transition-colors">app.aurimac.com</a>
+        <a href="#team" id="footer-team" class="hover:text-gray-300 transition-colors">Leadership</a>
         <a href="#privacy" onclick="openLegalModal('privacy'); return false;" id="footer-privacy" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
         <a href="#terms" onclick="openLegalModal('terms'); return false;" id="footer-terms" class="hover:text-gray-300 transition-colors">Terms of Service</a>
-        <!-- UPDATE HREF ONCE OFFICIAL LINKEDIN COMPANY PAGE SLUG IS CONFIRMED -->
-        <a href="https://www.linkedin.com/company/aurimac/" target="_blank" rel="noopener noreferrer" class="hover:text-gray-300 transition-colors">LinkedIn</a>
-        <a href="mailto:info@aurimac.com" class="hover:text-gray-300 transition-colors">info@aurimac.com</a>
+        <a href="https://www.linkedin.com/in/stefano-ribera-851454294/" target="_blank" rel="noopener noreferrer" class="hover:text-gray-300 transition-colors">LinkedIn</a>
+        <a href="mailto:sribera@aurimac.com" class="hover:text-gray-300 transition-colors">sribera@aurimac.com</a>
       </div>
     </div>
   </footer>
@@ -305,11 +446,11 @@
         <button type="button" onclick="closeLegalModal()" aria-label="Close" class="text-gray-400 hover:text-white text-xl leading-none px-2">&times;</button>
       </div>
       <div class="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-gray-300 leading-relaxed font-light">
-        <p class="text-gray-400 font-mono text-[11px]">Effective Date: January 1, 2026 | Contact: info@aurimac.com</p>
+        <p class="text-gray-400 font-mono text-[11px]">Effective Date: January 1, 2026 | Contact: sribera@aurimac.com</p>
         <p><strong class="text-white font-semibold">1. Scope.</strong> This Privacy Policy governs information collected through <span class="font-mono text-gray-200">aurimac.com</span> and the authenticated B2B SaaS platform at <span class="font-mono text-gray-200">app.aurimac.com</span> operated by AURIMAC™.</p>
-        <p><strong class="text-white font-semibold">2. Data Collected.</strong> We process only business contact details submitted voluntarily via email, institutional authentication credentials, security access logs, and customer-authorized operational, spatial, or assay datasets uploaded within tenant workspaces.</p>
-        <p><strong class="text-white font-semibold">3. Purpose &amp; Cloud Processing.</strong> Data is processed strictly to provide, secure, and synchronize B2B software functionality, automated document intelligence, and telemetry analytics across our Hybrid Edge-to-Cloud infrastructure. AURIMAC™ does not sell customer data or share confidential mining datasets with third parties.</p>
-        <p><strong class="text-white font-semibold">4. Security &amp; Retention.</strong> Tenant environments use encrypted transport (TLS), role-based access control, and logical isolation. Customer datasets are retained only for the duration of an active commercial agreement or as required by applicable law, and deleted upon verified tenant request.</p>
+        <p><strong class="text-white font-semibold">2. Data Collected.</strong> We process only business contact details submitted voluntarily, institutional authentication credentials, security access logs, and customer-authorized operational, spatial, commercialization, or assay datasets uploaded within tenant workspaces.</p>
+        <p><strong class="text-white font-semibold">3. Purpose &amp; Cloud AI Processing.</strong> Data is processed strictly to provide, secure, and synchronize B2B software functionality, multimodal AI document extraction, and quantitative analytics across our Hybrid Edge-to-Cloud infrastructure. AURIMAC™ does not sell customer data or share confidential mining datasets with unauthorized third parties.</p>
+        <p><strong class="text-white font-semibold">4. Security &amp; Retention.</strong> Tenant environments enforce encrypted transport (TLS 1.3), role-based access control, and logical tenant isolation. Customer datasets are retained only for the duration of an active commercial subscription or as required by applicable law, and deleted upon verified tenant request.</p>
         <p><strong class="text-white font-semibold">5. Rights &amp; Inquiries.</strong> Authorized users may request access, correction, or deletion of personal contact data by emailing <a href="mailto:info@aurimac.com" class="text-blue-400 hover:underline">info@aurimac.com</a>.</p>
       </div>
     </div>
@@ -323,12 +464,12 @@
         <button type="button" onclick="closeLegalModal()" aria-label="Close" class="text-gray-400 hover:text-white text-xl leading-none px-2">&times;</button>
       </div>
       <div class="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-gray-300 leading-relaxed font-light">
-        <p class="text-gray-400 font-mono text-[11px]">Effective Date: January 1, 2026 | Jurisdiction: Bolivia</p>
-        <p><strong class="text-white font-semibold">1. Authorized B2B Use.</strong> Access to <span class="font-mono text-gray-200">app.aurimac.com</span> is restricted to authorized commercial organizations and designated users. Unauthorized access attempts, automated scraping, reverse engineering, or credential sharing are strictly prohibited.</p>
-        <p><strong class="text-white font-semibold">2. Intellectual Property.</strong> All software architecture, user interfaces, algorithms, models, documentation, and trademarks associated with AURIMAC™ remain the exclusive intellectual property of AURIMAC™. Customers retain full ownership of all raw operational, geological, and laboratory data uploaded to their workspace.</p>
-        <p><strong class="text-white font-semibold">3. Decision-Support Software.</strong> AURIMAC™ provides analytical and compliance decision-support software. Final investment, engineering, and statutory mineral reporting sign-off (including JORC, NI 43-101, VALMIN, and CIMVAL filings) remains the sole responsibility of the customer and its accredited Competent / Qualified Persons.</p>
-        <p><strong class="text-white font-semibold">4. Availability &amp; Liability.</strong> Platform services are governed by the applicable enterprise subscription agreement. Except as expressly stated in writing, the website and software are provided on an "as-is" commercial basis without implied warranties.</p>
-        <p><strong class="text-white font-semibold">5. Contact.</strong> Legal and licensing inquiries may be directed to <a href="mailto:info@aurimac.com" class="text-blue-400 hover:underline">info@aurimac.com</a>.</p>
+        <p class="text-gray-400 font-mono text-[11px]">Effective Date: January 1, 2026 | Jurisdiction: Plurinational State of Bolivia</p>
+        <p><strong class="text-white font-semibold">1. Authorized B2B SaaS Use.</strong> Access to <span class="font-mono text-gray-200">app.aurimac.com</span> is provided to authorized commercial organizations, evaluators, and designated users. Unauthorized intrusion attempts, reverse engineering, or credential misuse are strictly prohibited.</p>
+        <p><strong class="text-white font-semibold">2. Intellectual Property.</strong> All software architecture, user interfaces, inference engines, mathematical optimization models, documentation, and trademarks associated with AURIMAC™ remain the exclusive intellectual property of AURIMAC™. Customers retain full ownership of all raw operational, geological, and commercial data uploaded to their tenant workspace.</p>
+        <p><strong class="text-white font-semibold">3. Decision-Support Software.</strong> AURIMAC™ provides quantitative analytical, blending, and compliance decision-support software. Final investment, engineering, customs, and statutory mineral reporting sign-off (including JORC, NI 43-101, VALMIN, CIMVAL, and SENARECOM filings) remains the responsibility of the customer and its accredited Qualified Persons.</p>
+        <p><strong class="text-white font-semibold">4. Availability &amp; Liability.</strong> Cloud SaaS services are governed by the applicable subscription agreement. Public sandbox environments are provided on an "as-is" basis for evaluation purposes without implied warranties.</p>
+        <p><strong class="text-white font-semibold">5. Contact.</strong> Licensing and enterprise inquiries may be directed to <a href="mailto:sribera@aurimac.com" class="text-blue-400 hover:underline">sribera@aurimac.com</a>.</p>
       </div>
     </div>
   </div>
@@ -337,149 +478,245 @@
   <script>
     const translations = {
       en: {
-        page_title: "AURIMAC™ | Hybrid Cloud-Edge Mining Intelligence & Fiduciary AI Platform",
-        brand_sub: "Mining AI Platform",
-        nav_app_btn: "Client Portal",
+        page_title: "AURIMAC™ | Hybrid Cloud-Edge Mining Intelligence & Fiduciary AI SaaS",
+        brand_sub: "B2B Mining AI SaaS",
+        nav_link_modules: "Platform",
+        nav_link_pricing: "SaaS Plans",
+        nav_link_team: "Leadership",
+        nav_app_btn: "Launch Live App",
         nav_contact_btn: "Contact",
-        hero_badge: "Hybrid Edge-to-Cloud Mining Intelligence SaaS",
-        hero_h1_pre: "Fiduciary Mining AI & Operational",
-        hero_h1_span: "Optimization.",
-        hero_p: "Scalable B2B SaaS platform uniting automated geochemical compliance, 3D spatial reconciliation, risk-adjusted capital modeling, and telemetry-driven fleet optimization across alluvial and open-pit mining operations.",
-        hero_cta_app: "Launch Platform →",
-        hero_cta_demo: "Request Access",
-        check_1: "Hybrid Edge-to-Cloud Sync",
-        check_2: "JORC / NI 43-101 / VALMIN Ready",
-        check_3: "AI & Physics-Informed Engine",
-        suite_eyebrow: "Integrated Platform Modules",
-        suite_heading: "End-to-End Quantitative Assurance from Assay to Shift Execution",
-        suite_sub: "AURIMAC™ connects geochemical governance, 3D spatial valuation, and live operational control inside a unified cloud-synchronized workspace.",
+        hero_badge: "Live B2B Cloud SaaS • Powered by Google Cloud & Vertex AI (Gemini)",
+        hero_h1_pre: "Fiduciary Mining AI, Blending &",
+        hero_h1_span: "Yield Optimization.",
+        hero_p: "Multi-tenant B2B SaaS platform uniting Gemini multimodal geochemical assurance, 3D metric spatial volumetrics, VALMIN risk-adjusted valuation, smelter NSR & stockpile blending MILP, and telemetry-driven fleet dispatch.",
+        hero_cta_app: "Launch Live SaaS App (app.aurimac.com) →",
+        hero_cta_demo: "View SaaS Plans",
+        sandbox_badge: "Live Demo Sandbox:",
+        sandbox_desc: "Interactive 4-module cloud workspace active 24/7 at app.aurimac.com with instant demo access.",
+        check_1: "Google Cloud & Vertex AI (Gemini)",
+        check_2: "JORC / NI 43-101 / ISO 17025",
+        check_3: "3D PostGIS SFCGAL & HiGHS MILP",
+        stat_1_lbl: "Symbolic & AI QA/QC",
+        stat_2_lbl: "SFCGAL Volumetrics",
+        stat_3_lbl: "Blending & Dispatch",
+        suite_eyebrow: "Integrated Cloud SaaS Suite",
+        suite_heading: "End-to-End Quantitative Assurance from Assay Certificate to Smelter Settlement",
+        suite_sub: "AURIMAC™ unifies multimodal AI document ingestion, 3D spatial valuation, concentrate stockpile blending, and shift fleet dispatch inside one multi-tenant cloud workspace.",
         card1_title: "Automated Geochemical Assurance",
-        card1_desc: "Cloud AI document extraction and automated QA/QC verification for laboratory assay certificates, flagging accreditation gaps, instrumental anomalies, and compliance deviations under ISO/IEC 17025, JORC, and NI 43-101 frameworks.",
-        card1_tag_a: "LIMS & Assay AI",
+        card1_desc: "Multimodal document extraction via Google Vertex AI (Gemini) paired with deterministic stoichiometric and spectral QA/QC rules to quarantine unaccredited or anomalous laboratory assays under ISO/IEC 17025 and JORC 2012.",
+        card1_tag_a: "Gemini Vision + LIMS",
         card1_tag_b: "ISO 17025 / JORC",
         card2_title: "3D Geodesic Digital Twin",
-        card2_desc: "Interactive spatial verification of concession boundaries, excavation geometries, and georeferenced sampling networks in true metric coordinates to establish auditable subsurface volume baselines.",
-        card2_tag_a: "Spatial Volumetrics",
-        card2_tag_b: "3D Reconciliation",
-        card3_title: "Risk-Adjusted Valuation & Due Diligence",
-        card3_desc: "Quantitative reconciliation engine benchmarking external resource and financial projections against verified physical reality, fleet capital requirements, and international VALMIN and CIMVAL valuation governance.",
-        card3_tag_a: "Capital Governance",
+        card2_desc: "Interactive WebGL 3D verification of concession boundaries, Delaunay TIN excavation surfaces, and georeferenced sampling intervals in true metric UTM coordinates using PostGIS 3D SFCGAL solids.",
+        card2_tag_a: "SFCGAL 3D Solids",
+        card2_tag_b: "Metric UTM Twin",
+        card3_title: "Risk-Adjusted Valuation & PEA",
+        card3_desc: "Automated Preliminary Economic Assessment engine combining IDW2 block interpolation, coupled MILP fleet CAPEX/OPEX sizing, and VALMIN 2015 / CIMVAL 2019 risk-adjusted NPV reconciliation.",
+        card3_tag_a: "Zero-Based PEA",
         card3_tag_b: "VALMIN / CIMVAL",
-        card4_title: "Tactical Fleet & Fuel Optimization",
-        card4_desc: "Physics-informed shift dispatch and haulage routing algorithms designed to minimize specific fuel consumption (L/m³) across variable terrain, haul gradients, and daily equipment availability constraints.",
-        card4_tag_a: "Kinematic Dispatch",
-        card4_tag_b: "Shift Efficiency",
-        card5_title: "Yield Shield & Fuel Reconciliation",
-        card5_desc: "Hydrodynamic feed-rate governance to protect fine-mineral recovery in washing circuits, paired with automated fuel ledger reconciliation to isolate operational variances and unaccounted losses in real time.",
-        card5_tag_a: "Recovery Control",
-        card5_tag_b: "Variance Detection",
-        card6_title: "Hybrid Edge-to-Cloud AI Architecture",
-        card6_desc: "Field nodes operate seamlessly during intermittent mine-site connectivity, synchronizing telemetry, spatial logs, and assay documents to scalable cloud infrastructure for multimodal AI extraction and continuous ML model training.",
-        card6_tag_a: "Cloud AI & Telemetry",
-        card6_tag_b: "Offline-Resilient Edge",
-        notice_title: "Platform Architecture: ",
-        notice_desc: "AURIMAC™ is delivered as a multi-tenant B2B cloud SaaS platform with optional offline-resilient edge synchronization for remote mining operations.",
-        notice_cta: "Open Client Portal →",
+        card4_title: "Smelter NSR & Stockpile Blending MILP",
+        card4_desc: "Fixed-point dual-ledger liquidation reconciling statutory mining royalties against international smelter offtake NSR (TC/RC, payable curves, umpire splitting limits) and MILP concentrate blending to dilute As/Sb/Bi impurities below port cliffs.",
+        card4_tag_a: "Dual-Ledger NSR",
+        card4_tag_b: "HiGHS Blending MILP",
+        card5_title: "Tactical Fleet, Yield & Fuel Audit",
+        card5_desc: "Physics-informed shift dispatch across 3D haulage graphs paired with Stokes-law SOS2 wash-plant recovery governance and kinematic fuel ledger auditing to eliminate unaccounted diesel losses.",
+        card5_tag_a: "Kinematic Dispatch",
+        card5_tag_b: "Stokes SOS2 Yield",
+        card6_title: "Hybrid Edge-to-Cloud Infrastructure",
+        card6_desc: "Offline-resilient mine-site telemetry nodes synchronize weighbridge HMACs, GPS streams, and assay PDFs to Google Cloud & Vertex AI for multimodal extraction, Arrow columnar analytics, and role-gated SaaS delivery.",
+        card6_tag_a: "Vertex AI & Gemini",
+        card6_tag_b: "Edge-to-Cloud Sync",
+        tiers_eyebrow: "B2B Cloud SaaS Subscriptions",
+        tiers_heading: "Role-Scoped Cloud Workspaces for Every Mining Value-Chain Tier",
+        tiers_sub: "Delivered as a zero-install, multi-tenant cloud SaaS subscription with role-based access control and API telemetry ingestion.",
+        t1_badge: "Operations SaaS",
+        t1_title: "Tactical Mine Operations",
+        t1_desc: "Shift-level MILP fleet dispatch, Stokes hydrodynamic wash-plant control, and kinematic diesel variance auditing for active mine sites.",
+        t1_cta: "Test in Live Sandbox →",
+        t2_badge: "Ore Traders & Mills",
+        t2_title: "Commercialization & Blending",
+        t2_desc: "Dual-ledger statutory royalty & international smelter NSR settlement, umpire assay arbitration, HMAC weighbridge verification, and MILP stockpile blending.",
+        t2_cta: "Launch Blending Engine →",
+        t3_badge: "Enterprise Cloud",
+        t3_title: "Fiduciary M&A & Full Suite",
+        t3_desc: "Complete 4-pillar workspace uniting Gemini LIMS certificate extraction, 3D SFCGAL volumetrics, VALMIN risk-adjusted PEA, commercialization, and multi-site cloud APIs.",
+        t3_cta: "Request Enterprise Tenant →",
+        team_eyebrow: "Founding Leadership",
+        team_heading: "Built by Systems Engineers & Empirical Mining Practitioners",
+        team_sub: "Headquartered in Bolivia at the heart of the Andean polymetallic and alluvial mining corridor, combining cloud AI software engineering with field-proven metallurgical economics.",
+        f1_role: "Co-Founder & Chief Technology Officer (CTO)",
+        f1_bio: "Leads cloud-native SaaS infrastructure, Google Cloud & Vertex AI (Gemini) multimodal document pipelines, zero-copy Apache Arrow data services, and interactive 3D WebGL analytical interfaces.",
+        f2_role: "Co-Founder & Chief Mining Domain Architect",
+        f2_bio: "Architects AURIMAC's relational 3NF–5NF data models, symbolic forward-chaining inference rules, smelter offtake NSR & statutory royalty reconciliation, stockpile blending MILP, and field operations kinematics.",
+        f2_loc: "Santa Cruz — La Paz, BO",
+        notice_title: "Cloud SaaS Architecture: ",
+        notice_desc: "AURIMAC™ runs as a multi-tenant cloud SaaS platform integrating Google Cloud & Vertex AI (Gemini) with offline-resilient edge synchronization for remote mining operations.",
+        notice_cta: "Open Live Platform →",
         footer_copy: "© 2026 AURIMAC™. All rights reserved. Santa Cruz de la Sierra — La Paz, Bolivia.",
-        footer_portal: "Client Portal",
+        footer_portal: "app.aurimac.com",
+        footer_team: "Leadership",
         footer_privacy: "Privacy Policy",
         footer_terms: "Terms of Service"
       },
       es: {
-        page_title: "AURIMAC™ | Plataforma Híbrida Cloud-Edge de Inteligencia Minera e IA Fiduciaria",
+        page_title: "AURIMAC™ | Plataforma B2B SaaS de Inteligencia Minera, Blending e IA Fiduciaria",
         brand_sub: "Plataforma IA Minera",
-        nav_app_btn: "Portal Clientes",
+        nav_link_modules: "Plataforma",
+        nav_link_pricing: "Planes SaaS",
+        nav_link_team: "Equipo Fundador",
+        nav_app_btn: "Abrir App en Vivo",
         nav_contact_btn: "Contacto",
-        hero_badge: "Plataforma SaaS Híbrida Edge-to-Cloud para Minería",
-        hero_h1_pre: "Inteligencia Minera Fiduciaria y Optimización",
-        hero_h1_span: "Operativa.",
-        hero_p: "Plataforma B2B SaaS escalable que integra cumplimiento geoquímico automatizado, conciliación espacial 3D, valoración de capital ajustada por riesgo y optimización de flota basada en telemetría para minería aluvial y a cielo abierto.",
-        hero_cta_app: "Abrir Plataforma →",
-        hero_cta_demo: "Solicitar Acceso",
-        check_1: "Sincronización Híbrida Edge-to-Cloud",
-        check_2: "Estándares JORC / NI 43-101 / VALMIN",
-        check_3: "Motor IA y Físico-Cuantitativo",
-        suite_eyebrow: "Módulos Integrados de la Plataforma",
-        suite_heading: "Aseguramiento Cuantitativo Integral desde el Laboratorio hasta el Turno",
-        suite_sub: "AURIMAC™ unifica la gobernanza geoquímica, la valoración espacial 3D y el comando operativo en un entorno SaaS sincronizado en la nube.",
+        hero_badge: "B2B Cloud SaaS en Vivo • Impulsado por Google Cloud y Vertex AI (Gemini)",
+        hero_h1_pre: "IA Minera Fiduciaria, Blending y",
+        hero_h1_span: "Optimización Operativa.",
+        hero_p: "Plataforma B2B SaaS multi-tenant que integra aseguramiento geoquímico multimodal con Gemini, volumetría espacial 3D UTM, valoración VALMIN ajustada por riesgo, liquidación NSR y mezcla MILP de stockpiles, y despacho táctico de flota.",
+        hero_cta_app: "Abrir Plataforma SaaS (app.aurimac.com) →",
+        hero_cta_demo: "Ver Planes SaaS",
+        sandbox_badge: "Sandbox Demo en Vivo:",
+        sandbox_desc: "Entorno interactivo de 4 módulos activo 24/7 en app.aurimac.com con acceso inmediato para evaluación.",
+        check_1: "Google Cloud y Vertex AI (Gemini)",
+        check_2: "JORC / NI 43-101 / ISO 17025",
+        check_3: "PostGIS 3D SFCGAL y HiGHS MILP",
+        stat_1_lbl: "Reglas AST e IA QA/QC",
+        stat_2_lbl: "Volumetría 3D SFCGAL",
+        stat_3_lbl: "Blending y Despacho",
+        suite_eyebrow: "Suite Cloud SaaS Integrada",
+        suite_heading: "Aseguramiento Cuantitativo Integral desde el Certificado LIMS hasta la Fundición",
+        suite_sub: "AURIMAC™ unifica extracción documental con IA multimodal, valoración espacial 3D, mezcla óptima de concentrados y despacho de turno en una sola plataforma en la nube.",
         card1_title: "Aseguramiento Geoquímico Automatizado",
-        card1_desc: "Extracción documental con IA en la nube y verificación QA/QC automatizada de certificados de ensayo, detectando brechas de acreditación, anomalías instrumentales y desvíos frente a ISO/IEC 17025, JORC y NI 43-101.",
-        card1_tag_a: "IA para LIMS y Ensayos",
+        card1_desc: "Extracción documental multimodal con Google Vertex AI (Gemini) combinada con reglas estequiométricas y espectrales deterministas para aislar ensayos anómalos o no acreditados bajo ISO/IEC 17025 y JORC 2012.",
+        card1_tag_a: "Gemini Vision + LIMS",
         card1_tag_b: "ISO 17025 / JORC",
         card2_title: "Gemelo Geodésico Digital 3D",
-        card2_desc: "Verificación espacial interactiva de perímetros de concesión, geometrías de excavación y redes de muestreo georreferenciadas en coordenadas métricas reales para establecer líneas base volumétricas verificables.",
-        card2_tag_a: "Volumetría Espacial",
-        card2_tag_b: "Conciliación 3D",
-        card3_title: "Valoración Ajustada por Riesgo y M&A",
-        card3_desc: "Motor de conciliación cuantitativa que contrasta proyecciones técnicas y financieras externas contra la realidad física verificada, requerimientos de flota y gobernanza de valoración VALMIN y CIMVAL.",
-        card3_tag_a: "Gobernanza de Capital",
+        card2_desc: "Verificación interactiva WebGL 3D de perímetros de concesión, superficies TIN Delaunay y muestras georreferenciadas en coordenadas métricas UTM reales mediante sólidos PostGIS 3D SFCGAL.",
+        card2_tag_a: "Sólidos 3D SFCGAL",
+        card2_tag_b: "Gemelo UTM Métrico",
+        card3_title: "Valoración Ajustada por Riesgo y PEA",
+        card3_desc: "Motor automatizado de Evaluación Económica Preliminar (PEA) con interpolación IDW2, dimensionamiento acoplado MILP de flota CAPEX/OPEX y conciliación NPV bajo códigos VALMIN 2015 y CIMVAL 2019.",
+        card3_tag_a: "PEA Base Cero",
         card3_tag_b: "VALMIN / CIMVAL",
-        card4_title: "Optimización Táctica de Flota y Diésel",
-        card4_desc: "Algoritmos de despacho y ruteo basados en física operacional para minimizar el consumo específico de combustible (L/m³) frente a pendientes, condiciones de vía y disponibilidad mecánica diaria.",
-        card4_tag_a: "Despacho Cinemático",
-        card4_tag_b: "Eficiencia de Turno",
-        card5_title: "Escudo de Recuperación y Combustible",
-        card5_desc: "Control hidrodinámico del caudal de alimentación para proteger la recuperación de mineral fino en planta, combinado con conciliación automatizada de combustible para aislar desvíos operativos en tiempo real.",
-        card5_tag_a: "Control Metalúrgico",
-        card5_tag_b: "Detección de Desvíos",
-        card6_title: "Arquitectura IA Híbrida Edge-to-Cloud",
-        card6_desc: "Nodos de campo con operación resiliente ante conectividad intermitente que sincronizan telemetría, registros espaciales y certificados con infraestructura cloud escalable para extracción IA multimodal y entrenamiento continuo de modelos ML.",
-        card6_tag_a: "IA Cloud y Telemetría",
-        card6_tag_b: "Edge Resiliente Offline",
-        notice_title: "Arquitectura de Despliegue: ",
-        notice_desc: "AURIMAC™ se entrega como plataforma B2B SaaS multi-tenant en la nube con sincronización opcional en nodos locales resilientes para operaciones mineras remotas.",
-        notice_cta: "Abrir Portal Clientes →",
+        card4_title: "Liquidación Dual NSR y Blending MILP",
+        card4_desc: "Liquidación en punto fijo que concilia regalías mineras de ley frente al Net Smelter Return internacional (TC/RC, pagabilidad, dirimencia) y optimización MILP de mezcla para diluir As/Sb/Bi bajo límites de rechazo.",
+        card4_tag_a: "Doble Contabilidad NSR",
+        card4_tag_b: "Blending MILP HiGHS",
+        card5_title: "Despacho Táctico, Planta y Diésel",
+        card5_desc: "Despacho cinemático de flota sobre rutas 3D combinado con control hidrodinámico SOS2 (Ley de Stokes) en planta de lavado y auditoría forense de varianza de combustible.",
+        card5_tag_a: "Despacho Cinemático",
+        card5_tag_b: "Recuperación Stokes",
+        card6_title: "Infraestructura Híbrida Edge-to-Cloud",
+        card6_desc: "Nodos resilientes en faena sincronizan pesajes HMAC de balanza, trazas GPS y certificados PDF hacia Google Cloud y Vertex AI para extracción multimodal y entrega SaaS por rol.",
+        card6_tag_a: "Vertex AI y Gemini",
+        card6_tag_b: "Sincronización Cloud",
+        tiers_eyebrow: "Suscripciones B2B Cloud SaaS",
+        tiers_heading: "Entornos Cloud por Rol para Cada Eslabón de la Cadena Minera",
+        tiers_sub: "Entregado como suscripción B2B SaaS multi-tenant sin instalación local, con control de acceso por rol e ingesta vía API.",
+        t1_badge: "SaaS Operaciones",
+        t1_title: "Operaciones Mineras Tácticas",
+        t1_desc: "Despacho MILP de flota por turno, control hidrodinámico de planta de lavado y auditoría cinemática de diésel para operaciones activas.",
+        t1_cta: "Probar en Sandbox →",
+        t2_badge: "Comercializadoras e Ingenios",
+        t2_title: "Comercialización y Blending",
+        t2_desc: "Liquidación dual de regalías y contratos Smelter NSR, arbitraje de dirimencia, sello HMAC de balanza y mezcla óptima MILP de stockpiles.",
+        t2_cta: "Abrir Motor de Blending →",
+        t3_badge: "Enterprise Cloud",
+        t3_title: "M&A Fiduciario y Suite Completa",
+        t3_desc: "Acceso total a los 4 pilares unificando extracción LIMS con Gemini, volumetría 3D SFCGAL, PEA ajustado por riesgo VALMIN, comercialización y APIs multi-sitio.",
+        t3_cta: "Solicitar Tenant Enterprise →",
+        team_eyebrow: "Liderazgo Fundador",
+        team_heading: "Construido por Ingenieros de Sistemas y Especialistas Mineros Empíricos",
+        team_sub: "Con sede en Bolivia en el corazón del corredor polimetálico y aluvial andino, fusionando ingeniería cloud e IA con economía metalúrgica de campo.",
+        f1_role: "Cofundador y Director de Tecnología (CTO)",
+        f1_bio: "Lidera la arquitectura SaaS nativa en la nube, pipelines multimodales en Google Cloud y Vertex AI (Gemini), servicios columnares Zero-Copy Apache Arrow e interfaces analíticas 3D WebGL.",
+        f2_role: "Cofundador y Arquitecto Jefe de Dominio Minero",
+        f2_bio: "Diseña los modelos relacionales 3NF–5NF, el motor simbólico de inferencia declarativa, la conciliación de contratos Smelter NSR y regalías, el solver MILP de blending y la cinemática operativa.",
+        f2_loc: "Santa Cruz — La Paz, BO",
+        notice_title: "Arquitectura Cloud SaaS: ",
+        notice_desc: "AURIMAC™ opera como plataforma B2B SaaS multi-tenant integrando Google Cloud y Vertex AI (Gemini) con sincronización resiliente para operaciones mineras remotas.",
+        notice_cta: "Abrir Plataforma en Vivo →",
         footer_copy: "© 2026 AURIMAC™. Todos los derechos reservados. Santa Cruz de la Sierra — La Paz, Bolivia.",
-        footer_portal: "Portal Clientes",
+        footer_portal: "app.aurimac.com",
+        footer_team: "Liderazgo",
         footer_privacy: "Política de Privacidad",
         footer_terms: "Términos de Servicio"
       },
       zh: {
-        page_title: "AURIMAC™ | 云边协同矿业智能与受托AI平台",
-        brand_sub: "矿业智能平台",
-        nav_app_btn: "客户平台",
+        page_title: "AURIMAC™ | 云边协同矿业智能、配矿优化与受托AI SaaS平台",
+        brand_sub: "矿业 AI SaaS",
+        nav_link_modules: "核心模块",
+        nav_link_pricing: "SaaS 方案",
+        nav_link_team: "创始团队",
+        nav_app_btn: "进入在线平台",
         nav_contact_btn: "联系我们",
-        hero_badge: "云边协同矿业智能 B2B SaaS 平台",
-        hero_h1_pre: "受托级矿业AI与生产运营",
-        hero_h1_span: "智能优化。",
-        hero_p: "可扩展的 B2B SaaS 平台，融合自动化地球化学合规核验、三维空间体积核算、风险调整资本估值与基于遥测的车队调度优化，全面赋能露天及砂金矿运营。",
-        hero_cta_app: "进入平台 →",
-        hero_cta_demo: "申请访问权限",
-        check_1: "云边协同弹性同步",
-        check_2: "兼容 JORC / NI 43-101 / VALMIN",
-        check_3: "AI与物理耦合决策引擎",
-        suite_eyebrow: "平台核心模块",
-        suite_heading: "从化验单核查到班次执行的全链路量化保障",
-        suite_sub: "AURIMAC™ 在统一的云同步工作台内打通地球化学治理、三维空间估值与现场战术调度。",
+        hero_badge: "实时 B2B 云端 SaaS • 基于 Google Cloud 与 Vertex AI (Gemini)",
+        hero_h1_pre: "受托级矿业AI、智能配矿与",
+        hero_h1_span: "产能优化。",
+        hero_p: "多租户 B2B SaaS 平台，融合 Gemini 多模态地球化学合规核验、三维米制空间体积核算、VALMIN 风险调整估值、冶炼厂 NSR 结算与 MILP 堆场配矿优化及车队调度。",
+        hero_cta_app: "启动在线 SaaS 平台 (app.aurimac.com) →",
+        hero_cta_demo: "查看 SaaS 订阅方案",
+        sandbox_badge: "实时演示沙盒：",
+        sandbox_desc: "四大核心模块云端工作台在 app.aurimac.com 全天候开放，支持一键体验。",
+        check_1: "Google Cloud 与 Vertex AI (Gemini)",
+        check_2: "JORC / NI 43-101 / ISO 17025",
+        check_3: "PostGIS 3D SFCGAL 与 HiGHS MILP",
+        stat_1_lbl: "符号推理与 AI 质控",
+        stat_2_lbl: "SFCGAL 三维体积",
+        stat_3_lbl: "智能配矿与调度",
+        suite_eyebrow: "一体化云端 SaaS 套件",
+        suite_heading: "从化验单解析到冶炼厂结算的全链路量化保障",
+        suite_sub: "AURIMAC™ 在统一的多租户云工作台内打通多模态 AI 文档解析、三维空间估值、精矿堆场配矿与班次车队调度。",
         card1_title: "自动化地球化学合规保障",
-        card1_desc: "结合云端多模态AI文档解析与自动化 QA/QC 校验机制，依据 ISO/IEC 17025、JORC 与 NI 43-101 框架识别实验室资质缺口、仪器读数异常及合规偏差。",
-        card1_tag_a: "LIMS 与化验单 AI",
+        card1_desc: "结合 Google Vertex AI (Gemini) 多模态文档提取与确定性化学计量及光谱质控规则，在 ISO/IEC 17025 与 JORC 2012 框架下自动隔离异常化验结果。",
+        card1_tag_a: "Gemini 视觉 + LIMS",
         card1_tag_b: "ISO 17025 / JORC",
         card2_title: "三维大地测量数字孪生",
-        card2_desc: "在真实米制投影坐标系下对矿权边界、采掘几何形态及空间采样点网进行交互式核验，建立可追溯的地下体积与储量基准。",
-        card2_tag_a: "三维空间体积核算",
-        card2_tag_b: "空间对账",
-        card3_title: "风险调整估值与并购尽调",
-        card3_desc: "定量对账引擎，将外部资源与财务预测与经核验的物理现实、车队资本需求及 VALMIN / CIMVAL 国际估值治理准则进行基准比对。",
-        card3_tag_a: "资本治理",
+        card2_desc: "基于 PostGIS 3D SFCGAL 实体模型，在真实米制 UTM 坐标系下交互式核验矿权边界、Delaunay TIN 采掘曲面及三维采样区间。",
+        card2_tag_a: "SFCGAL 三维实体",
+        card2_tag_b: "米制 UTM 数字孪生",
+        card3_title: "风险调整估值与 PEA 尽调",
+        card3_desc: "自动化初步经济评估（PEA）引擎，融合 IDW2 块段插值、MILP 车队资本与运营成本测算以及 VALMIN 2015 / CIMVAL 2019 风险调整净现值对账。",
+        card3_tag_a: "零基预算 PEA",
         card3_tag_b: "VALMIN / CIMVAL",
-        card4_title: "战术车队调度与油耗优化",
-        card4_desc: "基于物理工况的班次调度与运输路径算法，综合道路坡度、路况与设备完好率约束，最小化单位立方米燃油消耗（L/m³）。",
-        card4_tag_a: "动力学车队调度",
-        card4_tag_b: "班次能效优化",
-        card5_title: "回收率防护与燃油对账",
-        card5_desc: "通过流体动力学给矿速率控制保护洗选回路中的微细粒矿物回收，并结合自动化燃油台账核对实时锁定运营偏差与异常损耗。",
-        card5_tag_a: "回收率控制",
-        card5_tag_b: "异常偏差识别",
-        card6_title: "云边协同 AI 基础设施架构",
-        card6_desc: "矿区边缘节点在弱网或断网环境下稳定运行，并自动将遥测数据、空间日志及化验文件同步至可扩展云端架构，驱动多模态AI解析与机器学习模型持续训练。",
-        card6_tag_a: "云端 AI 与遥测",
-        card6_tag_b: "断网韧性边缘节点",
-        notice_title: "部署架构：",
-        notice_desc: "AURIMAC™ 以多租户 B2B 云端 SaaS 平台形式交付，并为偏远矿区提供可选的离线韧性边缘节点同步能力。",
-        notice_cta: "打开客户平台 →",
+        card4_title: "冶炼厂 NSR 结算与 MILP 配矿",
+        card4_desc: "定点双账本清算引擎，精准对账法定矿业特许权使用费与国际冶炼厂包销 NSR（TC/RC、计价曲线、仲裁分界限），并通过 MILP 配矿将砷/锑/铋杂质稀释至拒收线以下。",
+        card4_tag_a: "双账本 NSR 清算",
+        card4_tag_b: "HiGHS 智能配矿",
+        card5_title: "战术车队调度、选矿与燃油审计",
+        card5_desc: "基于三维运输网络动力学模型的班次车队调度，结合斯托克斯定律 SOS2 洗选回收率控制与燃油台账异常审计。",
+        card5_tag_a: "动力学车队调度",
+        card5_tag_b: "斯托克斯回收控制",
+        card6_title: "云边协同 AI 基础设施",
+        card6_desc: "具备断网韧性的矿区边缘节点将地磅 HMAC 签名、GPS 轨迹与化验 PDF 同步至 Google Cloud 与 Vertex AI，实现多模态解析与多租户权限交付。",
+        card6_tag_a: "Vertex AI 与 Gemini",
+        card6_tag_b: "云边弹性同步",
+        tiers_eyebrow: "B2B 云端 SaaS 订阅方案",
+        tiers_heading: "面向矿业全价值链的角色化云端工作台",
+        tiers_sub: "零本地安装的多租户云端 SaaS 订阅服务，内置角色权限控制与 API 遥测接入。",
+        t1_badge: "矿山运营版",
+        t1_title: "战术矿山调度工作台",
+        t1_desc: "涵盖班次 MILP 车队调度、洗选厂流体动力学回收率控制及柴油消耗偏差动力学审计。",
+        t1_cta: "进入实时沙盒体验 →",
+        t2_badge: "矿产贸易与选厂版",
+        t2_title: "矿产贸易清算与智能配矿",
+        t2_desc: "双账本法定税费与国际冶炼厂 NSR 清算、化验仲裁结算、地磅 HMAC 防作弊核验及 MILP 堆场配矿优化。",
+        t2_cta: "启动配矿优化引擎 →",
+        t3_badge: "企业云旗舰版",
+        t3_title: "受托并购尽调与全功能套件",
+        t3_desc: "完整开放四大核心模块：Gemini 化验单解析、三维 SFCGAL 储量核算、VALMIN 风险估值、贸易配矿及多矿区云 API。",
+        t3_cta: "申请企业级云租户 →",
+        team_eyebrow: "创始领导团队",
+        team_heading: "由云端系统工程师与实战派矿业架构师联合打造",
+        team_sub: "总部位于玻利维亚安第斯多金属与砂金矿核心走廊，深度融合云原生 AI 软件工程与一线冶金经济实践。",
+        f1_role: "联合创始人兼首席技术官 (CTO)",
+        f1_bio: "负责云原生 SaaS 架构、Google Cloud 与 Vertex AI (Gemini) 多模态文档流水线、Apache Arrow 零拷贝数据引擎及三维 WebGL 交互界面。",
+        f2_role: "联合创始人兼首席矿业领域架构师",
+        f2_bio: "主导 3NF–5NF 关系型数据建模、符号前向推理引擎、冶炼厂 NSR 与矿业税费双账本清算、MILP 智能配矿及矿山运输动力学建模。",
+        f2_loc: "玻利维亚 圣克鲁斯 — 拉巴斯",
+        notice_title: "云端 SaaS 架构：",
+        notice_desc: "AURIMAC™ 以多租户 B2B 云端 SaaS 平台运行，深度集成 Google Cloud 与 Vertex AI (Gemini)，并为偏远矿区提供断网韧性边缘同步。",
+        notice_cta: "打开在线平台 →",
         footer_copy: "© 2026 AURIMAC™. 保留所有权利。玻利维亚 圣克鲁斯 — 拉巴斯。",
-        footer_portal: "客户平台",
+        footer_portal: "app.aurimac.com",
+        footer_team: "创始团队",
         footer_privacy: "隐私政策",
         footer_terms: "服务条款"
       }
@@ -487,6 +724,9 @@
 
     const elementMap = [
       ['brand-sub', 'brand_sub'],
+      ['nav-link-modules', 'nav_link_modules'],
+      ['nav-link-pricing', 'nav_link_pricing'],
+      ['nav-link-team', 'nav_link_team'],
       ['nav-app-btn', 'nav_app_btn'],
       ['nav-contact-btn', 'nav_contact_btn'],
       ['hero-badge', 'hero_badge'],
@@ -495,9 +735,14 @@
       ['hero-p', 'hero_p'],
       ['hero-cta-app', 'hero_cta_app'],
       ['hero-cta-demo', 'hero_cta_demo'],
+      ['sandbox-badge', 'sandbox_badge'],
+      ['sandbox-desc', 'sandbox_desc'],
       ['check-1', 'check_1'],
       ['check-2', 'check_2'],
       ['check-3', 'check_3'],
+      ['stat-1-lbl', 'stat_1_lbl'],
+      ['stat-2-lbl', 'stat_2_lbl'],
+      ['stat-3-lbl', 'stat_3_lbl'],
       ['suite-eyebrow', 'suite_eyebrow'],
       ['suite-heading', 'suite_heading'],
       ['suite-sub', 'suite_sub'],
@@ -525,11 +770,35 @@
       ['card6-desc', 'card6_desc'],
       ['card6-tag-a', 'card6_tag_a'],
       ['card6-tag-b', 'card6_tag_b'],
+      ['tiers-eyebrow', 'tiers_eyebrow'],
+      ['tiers-heading', 'tiers_heading'],
+      ['tiers-sub', 'tiers_sub'],
+      ['t1-badge', 't1_badge'],
+      ['t1-title', 't1_title'],
+      ['t1-desc', 't1_desc'],
+      ['t1-cta', 't1_cta'],
+      ['t2-badge', 't2_badge'],
+      ['t2-title', 't2_title'],
+      ['t2-desc', 't2_desc'],
+      ['t2-cta', 't2_cta'],
+      ['t3-badge', 't3_badge'],
+      ['t3-title', 't3_title'],
+      ['t3-desc', 't3_desc'],
+      ['t3-cta', 't3_cta'],
+      ['team-eyebrow', 'team_eyebrow'],
+      ['team-heading', 'team_heading'],
+      ['team-sub', 'team_sub'],
+      ['f1-role', 'f1_role'],
+      ['f1-bio', 'f1_bio'],
+      ['f2-role', 'f2_role'],
+      ['f2-bio', 'f2_bio'],
+      ['f2-loc', 'f2_loc'],
       ['notice-title', 'notice_title'],
       ['notice-desc', 'notice_desc'],
       ['notice-cta', 'notice_cta'],
       ['footer-copy', 'footer_copy'],
       ['footer-portal', 'footer_portal'],
+      ['footer-team', 'footer_team'],
       ['footer-privacy', 'footer_privacy'],
       ['footer-terms', 'footer_terms']
     ];
